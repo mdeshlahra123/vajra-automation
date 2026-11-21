@@ -1,23 +1,12 @@
 {
- "made": "2026-11-21 02:15",
+ "made": "2026-11-22 01:12",
  "src": "llm",
  "next_angles": [
-  "wash and reuse",
+  "money / repeat ply cost",
   "one man lifts / light",
-  "smooth finish (column/slab)"
+  "wash and reuse"
  ],
  "avoid_hooks": [
-  "Monsoon mein ghar ka construction kaise karein? Slab dhalai, curing, shuttering aur site s",
-  "Bhari ply chhodho aur switch kijiye lightweight PP shuttering sheet par jo paani se bilkul",
-  "Monsoon mein slab dhalai ki sabse badi galti!",
-  "Slab dhalai se pehle cover block check kiya kya?",
-  "Barish aur keechad mein bhi site ka kaam nahi rukega jab aap use karenge waterproof PP shu",
-  "Ye hai asli solution! VAJRA PP shuttering sheet se shuttering ka kaam aasan aur smooth.",
-  "Jab budget pe baat aaye, toh contractor aur engineer ke paseene छूट जाते हैं. Brown ply k",
-  "Column khula aur chhed hi chhed 😱",
-  "Waterproof PP shuttering sheet se barish aur keechad mein bhi site ka kaam chalu rakhiye.",
-  "Slab dhalai ke baad jaldi de-shuttering karne se concrete kamzor ho sakta hai. Sahi time p",
-  "Dhalai ke baad aasan wash aur reuse ke liye chuniye VAJRA PP shuttering sheet.",
   "Dhalai ke time shuttering ki tension khatam kijiye hamari light-weight PP shuttering sheet",
   "Shuttering ka kharcha har slab pe badh raha hai? VAJRA PP shuttering sheet apnane ka samay",
   "Shuttering kaatna ab bahut aasan",
@@ -25,15 +14,19 @@
   "Myth: PP sheet mein kil nahi lagti",
   "Har project mein ply badalne ka jhanjhat chhoriye aur VAJRA PP shuttering sheet apnaiye.",
   "Kya barish mein dhalai karni chahiye?",
-  "Slab dhalai mein cover block miss mat kijiye! Sahi cover aur PP shuttering sheet se milti "
+  "Slab dhalai mein cover block miss mat kijiye! Sahi cover aur PP shuttering sheet se milti ",
+  "Slab dhalai ke baad jaldi de-shuttering karne se concrete kamzor ho sakta hai. Sahi time p",
+  "Waterproof PP shuttering sheet se barish aur keechad mein bhi site ka kaam chalu rakhiye.",
+  "Deshuttering ke baad plaster ka kharcha bachana hai? VAJRA PP shuttering sheet se concrete",
+  "Ply har baar naya lene ka kharcha band kijiye aur site par profit bachaiye.",
+  "Dhalai ke baad aasan wash aur reuse ke liye chuniye VAJRA PP shuttering sheet."
  ],
  "hook_ideas": [
-  "Paani se dho kar dobara use karo aasaani se",
-  "Ek haath se uthao ye halki shuttering sheet",
-  "Bina kisi pareshani ke saaf karo ye sheet",
-  "Halki sheet jo ek aadmi akele utha le",
-  "Dhalai ke baad bas paani dalo, nayi jaisi karo"
+  "Har project mein nayi ply ka kharcha khatam",
+  "Ek man aaram se uthaye lightweight sheet",
+  "Paani se kharab nahi hoti yeh sheet",
+  "Sahi handling se ply se zyada chalti hai"
  ],
- "diagnosis": "Action-oriented washing and lightweight handling reels with real site footage are driving massive plays and high comment counts. Theoretical or question-based hooks with low watch time continue to underperform because contractors prefer visual proof over questions.",
- "median_plays": 4432
+ "diagnosis": "Money/repeat ply cost and washable reuse reels continue to pull massive plays past 48h, while generic or question-based hooks lag in watch time and reach. Real site footage consistently outperforms generic AI loops by building immediate trust with contractors.",
+ "median_plays": 4640
 }

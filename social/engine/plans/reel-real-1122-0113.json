@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "issues": [
+    "Source clip contains existing on-screen text overlays from previous version"
+  ],
+  "title": "Recut: Repeat Ply Cost Pain",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 4.2,
+      "vo": "Har dhalai par ply ka kharcha repeat kyu karna?",
+      "text1": "Ply ka kharcha",
+      "text2": "Har baar kyu?",
+      "_len": 4.2,
+      "_promised": "real site clip reel-real-1109-2225.mp4 0.0-4.2s: Har dhalai par ply ka kharcha repeat kyu karna?"
+    },
+    {
+      "clip": 0,
+      "start": 12.5,
+      "end": 16.5,
+      "vo": "Smooth concrete finish, aur sahi handling se ply se zyada chalegi.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.82,
+      "_promised": "real site clip reel-real-1109-2225.mp4 12.5-16.5s: Smooth concrete finish, aur sahi handling se ply se zyada chalegi."
+    },
+    {
+      "clip": 0,
+      "start": 4.5,
+      "end": 8.0,
+      "vo": "Pan-India dispatch ready hai, thekedar ko bhejo aur kharcha bachao.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.9,
+      "_promised": "real site clip reel-real-1109-2225.mp4 4.5-8.0s: Pan-India dispatch ready hai, thekedar ko bhejo aur kharcha bachao."
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Har project mein ply ka kharcha repeat mat kijiye. VAJRA PP shuttering sheet se har dhalai banti hai aasan aur kifayati.\n\nSmooth concrete finish payein aur sahi handling ke saath sheet ply se 2-3 guna zyada chalayein. Raipur godown se pan-India dispatch uplabdh hai.\n\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\n\nFollow kijiye @vajraformwork\nCall / WhatsApp: 83050 70160\n\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": false,
+    "scenes": [
+      {
+        "n": 1,
+        "match": false,
+        "seen": "Workers assembling column shuttering using grey VAJRA sheets with wooden framing, with on-screen text box showing 'Ply ka kharcha dho / Har baar kyu?'.",
+        "problem": "Scene addresses the plywood problem ('Ply ka kharcha') but shows grey VAJRA sheets instead of brown wooden plywood, violating the brand rule. Additionally, the on-screen text contains overlapping/stray text ('dho')."
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Close-up of a smooth de-shuttered concrete column on an active construction site, with on-screen text card 'Smooth column finish / Thekedar ko bhejo'.",
+        "problem": "Unapproved on-screen text banner present when none was specified in the script."
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "Stacks of white/grey sheets on pallets inside a warehouse/godown with text banner 'Godown stock ready / Pan-India dispatch'.",
+        "problem": "Unapproved on-screen text banner present when none was specified in the script."
+      }
+    ],
+    "issues": [
+      "Scene 1 violates brand rule: problem/ply scenes must show brown wooden plywood, not grey VAJRA sheets.",
+      "Scene 1 has garbled/overlapping text ('Ply ka kharcha dho').",
+      "Scenes 2 and 3 include on-screen text banners not approved in the script."
+    ]
+  },
+  "review_line": "⚠️ Reviewer: script se alag hai, dhyan se dekho.\nScene 1: Scene addresses the plywood problem ('Ply ka kharcha') but shows grey VAJRA sheets instead of brown wooden plywood, violating the brand rule. Additionally, the on-screen text contains overlapping/stray text ('dho').\nScene 1 violates brand rule: problem/ply scenes must show brown wooden plywood, not grey VAJRA sheets.\nScene 1 has garbled/overlapping text ('Ply ka kharcha dho').\nScenes 2 and",
+  "build_log": [
+    "plan ok=True issues=['Source clip contains existing on-screen text overlays from previous version']",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ⚠️ Reviewer: script se alag hai, dhyan se dekho. | Scene 1: Scene addresses the plywood problem ('Ply ka kharcha') but shows grey VAJRA sheets instead of brown wooden plywood, violating the brand rule. Additionally, the on-screen text contains overlapping/stray text ('dho'). | Scene 1 violates brand rule: problem/ply scenes must show brown wooden plywood, not grey VAJRA sheets. | Scene 1 has garbled/overlapping text ('Ply ka kharcha dho'). | Scenes 2 and"
+  ],
+  "seconds": 18.1,
+  "note": "RECUT of a winning reel (57759 FB plays). Keep the strongest moments but use a NEW hook (not: Bhari ply chhodho aur switch kijiye lightweight PP shuttering sheet par jo paani se bilkul), new voice lines, different segment order. Angle: money / repeat ply cost",
+  "who": "growth"
+}

@@ -950,6 +950,17 @@
       "status": "approved",
       "by": "auto",
       "publish": "todo"
+    },
+    {
+      "id": "reel-real-1122-0113",
+      "title": "Real reel from growth: Recut: Repeat Ply Cost Pain (18s)\n⚠️ Reviewer: script se alag hai, dhyan se dekho.\nScene 1: Scene addresses the plywood problem ('Ply ka kharcha') but shows grey VAJRA sheets instead of brown wooden plywood, violating the brand rule. Additionally, the on-screen text contains overlapping/stray text ('dho').\nScene 1 violates brand rule: problem/ply scenes must show brown wooden plywood, not grey VAJRA sheets.\nScene 1 has garbled/overlapping text ('Ply ka kharcha dho').\nScenes 2 and",
+      "file": "social/media/reel-real-1122-0113.mp4",
+      "caption": "captions/reel-real-1122-0113.txt",
+      "position": "alternate",
+      "real": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }
