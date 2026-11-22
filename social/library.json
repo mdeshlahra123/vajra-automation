@@ -297,7 +297,7 @@
     "path": "assets/clips/tg-1106-1853-1.mp4",
     "inbox": "",
     "desc": "REAL: grey VAJRA sheet stacked on a muddy construction site during rain",
-    "ai": false,
+    "ai": true,
     "ok": true,
     "who": "MrBeast",
     "added": "2026-11-06",
@@ -308,7 +308,7 @@
     "path": "assets/clips/tg-1106-1853-2.mp4",
     "inbox": "",
     "desc": "REAL: workers unloading grey VAJRA sheets from a truck at a construction site",
-    "ai": false,
+    "ai": true,
     "ok": true,
     "who": "MrBeast",
     "added": "2026-11-06",
@@ -698,5 +698,16 @@
     "who": "MrBeast",
     "added": "2026-11-15",
     "secs": 29.9
+  },
+  "cl-tg-1123-0143-1": {
+    "type": "video",
+    "path": "assets/clips/tg-1123-0143-1.mp4",
+    "inbox": "",
+    "desc": "REAL: labour installing wooden framing on grey VAJRA sheet for shuttering",
+    "ai": false,
+    "ok": true,
+    "who": "MrBeast",
+    "added": "2026-11-23",
+    "secs": 31.1
   }
 }
