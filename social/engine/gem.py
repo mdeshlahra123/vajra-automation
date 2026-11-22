@@ -47,7 +47,7 @@ def groq(prompt, json_mode=False, model="llama-3.3-70b-versatile"):
     key = os.environ.get("GROQ_API_KEY")
     if not key:
         raise RuntimeError("no GROQ_API_KEY")
-    body = {"model": model, "messages": [{"role": "user", "content": prompt if isinstance(prompt, str) else json.dumps(prompt)}]}
+    body = {"model": groq_model(model), "messages": [{"role": "user", "content": prompt if isinstance(prompt, str) else json.dumps(prompt)}]}
     if json_mode:
         body["response_format"] = {"type": "json_object"}
     req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions", data=json.dumps(body).encode(),
@@ -59,6 +59,21 @@ def groq(prompt, json_mode=False, model="llama-3.3-70b-versatile"):
 def img_part(path):
     mime = "image/png" if path.lower().endswith(".png") else "image/jpeg"
     return {"type": "image", "mime_type": mime, "data": base64.b64encode(open(path, "rb").read()).decode()}
+
+
+_GROQ = []
+def groq_model(want="llama-3.3-70b-versatile"):
+    """22 Nov: Groq retires models (planner got HTTP 404). Ask Groq which chat models exist and use the best live one."""
+    if not _GROQ:
+        try:
+            req = urllib.request.Request("https://api.groq.com/openai/v1/models", headers={"Authorization": "Bearer " + os.environ.get("GROQ_API_KEY", ""), "User-Agent": "vajra"})
+            ids = [m["id"] for m in json.load(urllib.request.urlopen(req, timeout=20))["data"]]
+            pref = [want, "openai/gpt-oss-120b", "llama-3.3-70b-versatile", "moonshotai/kimi-k2-instruct", "qwen/qwen3-32b", "openai/gpt-oss-20b"]
+            chat = [i for i in ids if not any(x in i for x in ("whisper", "tts", "guard", "embed", "orpheus"))]
+            _GROQ.append(next((m for m in pref if m in ids), chat[0] if chat else want))
+        except Exception:
+            _GROQ.append(want)
+    return _GROQ[0]
 
 
 def interact(model, inp, response_format=None, generation_config=None):
@@ -77,12 +92,19 @@ def interact(model, inp, response_format=None, generation_config=None):
     chain = []
     if _omni_key():
         chain.append(("omniroute", lambda: _omni(content, has_img, want_json)))
-    chain.append(("gemini", lambda: _req("interactions", body)))
+    def _gem_retry():   # 22 Nov: one retry after a Gemini 5xx / deadline (a 504 killed a library reel)
+        try:
+            return _req("interactions", body)
+        except Exception as e:
+            if not re.search(r"HTTP 5\d\d|Deadline|timed out", str(e)):
+                raise
+            time.sleep(15); return _req("interactions", body)
+    chain.append(("gemini", _gem_retry))
     chain.append(("nvidia", lambda: _oa_call("https://integrate.api.nvidia.com/v1/chat/completions", os.environ.get("NVIDIA_API_KEY"),
                                              "nvidia/nemotron-3.5-super-vl-120b-a12b", content, want_json)))
     if not has_img:
         chain.append(("groq", lambda: _oa_call("https://api.groq.com/openai/v1/chat/completions", os.environ.get("GROQ_API_KEY"),
-                                               "llama-3.3-70b-versatile", content, want_json)))
+                                               groq_model(), content, want_json)))
     errs = []
     for name, fn in chain:
         try:
