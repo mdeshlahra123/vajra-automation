@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Cost cut with one-man PP sheet",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Har project mein nayi ply ka kharcha khatam?",
+      "text1": "Nayi ply ka kharcha?",
+      "text2": "Khatam karo!",
+      "_len": 4.0,
+      "_promised": "AI clip tg-1104-0827-3.mp4 0.0-4.0s: Har project mein nayi ply ka kharcha khatam?"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Ek aadmi aaram se uthata hai lightweight PP sheet",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0600000000000005,
+      "_promised": "AI clip tg-1111-0037-2.mp4 0.0-4.0s: Ek aadmi aaram se uthata hai lightweight PP sheet"
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "De-shuttering se milti smooth concrete finish",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "real site clip slab-deshutter.mp4 0.0-4.0s: De-shuttering se milti smooth concrete finish"
+    },
+    {
+      "clip": 3,
+      "start": 0.0,
+      "end": 3.0,
+      "vo": "Beam box ready, sirf ek sheet se",
+      "text1": "",
+      "text2": "",
+      "_len": 3.66,
+      "_promised": "real site clip beambox-pp-ground-2.mp4 0.0-3.0s: Beam box ready, sirf ek sheet se"
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Har slab pe nayi ply ka kharcha? VAJRA PP shuttering sheet se bachao!\nEk aadmi se lift, smooth finish, reuse bhi easy.\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork | 83050 70160\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review_line": "⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash ",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash "
+  ],
+  "seconds": 19.4,
+  "note": "recipe: AI clips then real clips. items: FLOW AI clip (owner, 4 Nov); AI (Flow, long-1111 shots 1-5): labour installing grey VAJRA sheet on site; REAL: de-shuttering formwork from below a slab; REAL: PP beam-box moulds ready for casting",
+  "who": "library",
+  "files": [
+    "assets/clips/tg-1104-0827-3.mp4",
+    "assets/clips/tg-1111-0037-2.mp4",
+    "assets/clips/slab-deshutter.mp4",
+    "assets/clips/beambox-pp-ground-2.mp4"
+  ]
+}

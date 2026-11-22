@@ -972,6 +972,17 @@
       "status": "approved",
       "by": "auto",
       "publish": "todo"
+    },
+    {
+      "id": "reel-real-1122-2017",
+      "title": "AI + real reel from library: Cost cut with one-man PP sheet (19s)\n⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash ",
+      "file": "social/media/reel-real-1122-2017.mp4",
+      "caption": "captions/reel-real-1122-2017.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }
