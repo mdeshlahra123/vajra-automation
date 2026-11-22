@@ -706,6 +706,14 @@
       "video": "https://vajraformwork.vercel.app/social/reel-real-1122-1901.mp4",
       "ai": true,
       "evening": true
+    },
+    {
+      "id": "reel-gen-1122-2045",
+      "caption": "captions/reel-gen-1122-2045.txt",
+      "posted": "",
+      "video": "https://vajraformwork.vercel.app/social/reel-gen-1122-2045.mp4",
+      "ai": true,
+      "evening": true
     }
   ],
   "hold": [

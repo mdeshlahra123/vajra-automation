@@ -983,6 +983,33 @@
       "status": "approved",
       "by": "auto",
       "publish": "todo"
+    },
+    {
+      "id": "reel-gen-1122-2032",
+      "file": "social/media/reel-gen-1122-2032.mp4",
+      "caption": "captions/reel-gen-1122-2032.txt",
+      "title": "CHECK: Readable text/logos (VAJRA) are printed on the grey sheets in Frame 3. · Muse reel: Monsoon Ply Problem to VAJRA Light Solution",
+      "position": "end",
+      "status": "sent",
+      "by": "owner",
+      "at": "2026-11-22 20:55",
+      "ai": true,
+      "skit": true,
+      "msg_id": 1247,
+      "sent_at": "2026-11-22 20:56"
+    },
+    {
+      "id": "reel-gen-1122-2045",
+      "file": "social/media/reel-gen-1122-2045.mp4",
+      "caption": "captions/reel-gen-1122-2045.txt",
+      "title": "🎬 Muse reel: VAJRA Light Weight Demo Reel · ✅ auto-check",
+      "position": "end",
+      "status": "approved",
+      "by": "auto",
+      "at": "2026-11-22 20:56",
+      "ai": true,
+      "skit": true,
+      "publish": "todo"
     }
   ]
 }

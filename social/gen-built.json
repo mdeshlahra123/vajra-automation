@@ -13,5 +13,15 @@
   "status": "built",
   "reel": "reel-ep-1116-0230",
   "gate": "ok"
+ },
+ "gen-1122-2032": {
+  "status": "built",
+  "reel": "reel-gen-1122-2032",
+  "gate": "Readable text/logos (VAJRA) are printed on the grey sheets in Frame 3."
+ },
+ "gen-1122-2045": {
+  "status": "built",
+  "reel": "reel-gen-1122-2045",
+  "gate": "ok"
  }
 }
