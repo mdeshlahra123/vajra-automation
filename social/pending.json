@@ -961,6 +961,17 @@
       "status": "approved",
       "by": "auto",
       "publish": "todo"
+    },
+    {
+      "id": "reel-real-1122-1901",
+      "title": "AI reel from library: Ply cost pain vs VAJRA solution (25s)\n⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 503: {\"error\":{\"message\":\"gemini-3.8-flash is currently experiencing high",
+      "file": "social/media/reel-real-1122-1901.mp4",
+      "caption": "captions/reel-real-1122-1901.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }

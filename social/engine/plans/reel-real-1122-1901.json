@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Ply cost pain vs VAJRA solution",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 3.0,
+      "vo": "Ply ka kharcha har baar naya, aapka profit kitna?",
+      "text1": "Ply ka kharcha?",
+      "text2": "Har baar naya?",
+      "_len": 4.5,
+      "_promised": "AI clip ai-ply-broken-wet.mp4 0.0-3.0s: Ply ka kharcha har baar naya, aapka profit kitna?"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Ek aadmi se uthaye, lightweight PP sheet, baar‑baar reuse.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.86,
+      "_promised": "AI clip tg-1106-1853-2.mp4 0.0-4.0s: Ek aadmi se uthaye, lightweight PP sheet, baar‑baar reuse."
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 2.0,
+      "vo": "Profit hi sabse bada fayda.",
+      "text1": "",
+      "text2": "",
+      "_len": 2.78,
+      "_promised": "AI clip tg-1106-1853-2.mp4 0.0-2.0s: Profit hi sabse bada fayda."
+    },
+    {
+      "clip": "real-photo",
+      "start": 0,
+      "end": 4.46,
+      "_len": 4.46,
+      "vo": "Ye hai VAJRA PP shuttering sheet, poora slab isi par.",
+      "text1": "Poora slab",
+      "text2": "VAJRA sheet par",
+      "_promised": "REAL still photo of VAJRA: REAL slab underside fully shuttered with grey VAJRA sheets on a yellow steel frame (slab use)"
+    },
+    {
+      "clip": "real-photo",
+      "start": 0,
+      "end": 3.98,
+      "_len": 3.98,
+      "vo": "Shuttering khula, aur column ekdum smooth.",
+      "text1": "Shuttering khula",
+      "text2": "Column smooth",
+      "_promised": "REAL still photo of VAJRA: REAL smooth finished concrete column on site (proof of finish)"
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Ply ka kharcha har baar naya? VAJRA PP shuttering sheet se bachaye profit.\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork 83050 70160\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review_line": "⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 503: {\"error\":{\"message\":\"gemini-3.8-flash is currently experiencing high",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_reque",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 503: {\"error\":{\"message\":\"gemini-3.8-flash is currently experiencing high"
+  ],
+  "seconds": 24.7,
+  "note": "recipe: AI clips + real photos. items: AI/Flow: broken water-soaked brown plywood debris (ply problem); REAL: workers unloading grey VAJRA sheets from a truck at a construction site",
+  "who": "library",
+  "files": [
+    "assets/clips/ai-ply-broken-wet.mp4",
+    "assets/clips/tg-1106-1853-2.mp4"
+  ]
+}
