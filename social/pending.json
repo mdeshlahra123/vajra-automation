@@ -915,7 +915,7 @@
       "real": true,
       "status": "approved",
       "by": "auto",
-      "publish": "todo"
+      "publish": "done"
     },
     {
       "id": "reel-studio-1120-t5",
@@ -938,7 +938,7 @@
       "ai": true,
       "status": "approved",
       "by": "auto",
-      "publish": "todo"
+      "publish": "done"
     },
     {
       "id": "reel-real-1121-2021",
@@ -949,7 +949,7 @@
       "real": true,
       "status": "approved",
       "by": "auto",
-      "publish": "todo"
+      "publish": "done"
     },
     {
       "id": "reel-real-1122-0113",
@@ -960,7 +960,7 @@
       "real": true,
       "status": "approved",
       "by": "auto",
-      "publish": "todo"
+      "publish": "done"
     },
     {
       "id": "reel-real-1122-1901",
@@ -971,7 +971,7 @@
       "ai": true,
       "status": "approved",
       "by": "auto",
-      "publish": "todo"
+      "publish": "done"
     },
     {
       "id": "reel-real-1122-2017",
@@ -982,7 +982,7 @@
       "ai": true,
       "status": "approved",
       "by": "auto",
-      "publish": "todo"
+      "publish": "done"
     },
     {
       "id": "reel-gen-1122-2032",
@@ -997,7 +997,7 @@
       "skit": true,
       "msg_id": 1247,
       "sent_at": "2026-11-22 20:56",
-      "publish": "todo"
+      "publish": "done"
     },
     {
       "id": "reel-gen-1122-2045",
@@ -1010,7 +1010,7 @@
       "at": "2026-11-22 20:56",
       "ai": true,
       "skit": true,
-      "publish": "todo"
+      "publish": "done"
     },
     {
       "id": "reel-studio-1122-1920",
@@ -1021,7 +1021,7 @@
       "ai": true,
       "status": "approved",
       "by": "auto",
-      "publish": "todo"
+      "publish": "done"
     }
   ]
 }

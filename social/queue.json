@@ -666,7 +666,8 @@
       "caption": "captions/reel-gen-1122-2032.txt",
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-gen-1122-2032.mp4",
-      "ai": true
+      "ai": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-gen-1122-2032-cover.jpg"
     },
     {
       "id": "reel-real-1122-1901",
@@ -674,7 +675,8 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-real-1122-1901.mp4",
       "ai": true,
-      "evening": true
+      "evening": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-real-1122-1901-cover.jpg"
     },
     {
       "id": "reel-studio-s1",
@@ -682,7 +684,8 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-studio-s1.mp4",
       "ai": true,
-      "evening": true
+      "evening": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-studio-s1-cover.jpg"
     },
     {
       "id": "reel-studio-1122-1920",
@@ -690,7 +693,8 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-studio-1122-1920.mp4",
       "ai": true,
-      "evening": true
+      "evening": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-studio-1122-1920-cover.jpg"
     },
     {
       "id": "reel-real-1121-2021",
@@ -698,7 +702,8 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-real-1121-2021.mp4",
       "real": true,
-      "evening": true
+      "evening": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-real-1121-2021-cover.jpg"
     },
     {
       "id": "reel-real-1102-1645",
@@ -706,7 +711,8 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-real-1102-1645.mp4",
       "real": true,
-      "evening": true
+      "evening": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-real-1102-1645-cover.jpg"
     },
     {
       "id": "reel-real-1120-1001",
@@ -714,7 +720,8 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-real-1120-1001.mp4",
       "real": true,
-      "evening": true
+      "evening": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-real-1120-1001-cover.jpg"
     },
     {
       "id": "v-n4-cage",
