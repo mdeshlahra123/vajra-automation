@@ -1042,13 +1042,14 @@
       "caption": "captions/reel-gen-1122-2107.txt",
       "title": "CHECK: Readable brand text 'VAJRA' is printed on the grey sheets, which is listed as a failure condition. · Muse reel: VAJRA Wash & Reuse Demo",
       "position": "end",
-      "status": "sent",
-      "by": "owner",
-      "at": "2026-11-22 23:14",
+      "status": "approved",
+      "by": "MrBeast",
+      "at": "2026-11-23 01:39",
       "ai": true,
       "skit": true,
       "msg_id": 1254,
-      "sent_at": "2026-11-22 23:15"
+      "sent_at": "2026-11-22 23:15",
+      "publish": "todo"
     },
     {
       "id": "reel-real-1123-0129",
