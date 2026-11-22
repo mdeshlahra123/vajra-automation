@@ -1049,6 +1049,17 @@
       "skit": true,
       "msg_id": 1254,
       "sent_at": "2026-11-22 23:15"
+    },
+    {
+      "id": "reel-real-1123-0129",
+      "title": "AI reel from growth: Money angle reel - ply cost vs PP (22s)\n⚠️ Reviewer: script se alag hai, dhyan se dekho.\nScene 2: Promised an AI clip showing 'Aasan cutting' (easy cutting), but the visual shows workers resting/drinking tea instead of cutting or using the sheet.\nScene 2 does not match the promised content: it shows workers drinking tea instead of the promised 'Aasan cutting' AI clip.",
+      "file": "social/media/reel-real-1123-0129.mp4",
+      "caption": "captions/reel-real-1123-0129.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }

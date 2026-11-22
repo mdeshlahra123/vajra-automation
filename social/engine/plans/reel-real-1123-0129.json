@@ -1,0 +1,113 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Money angle reel - ply cost vs PP",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Ek haath se sheet uthao, ply ka bojh chhodo",
+      "text1": "Ply ka kharcha?",
+      "text2": "PP se bachao",
+      "_len": 4.0,
+      "_promised": "AI clip tg-1115-1708-1.mp4 0.0-4.0s: Ek haath se sheet uthao, ply ka bojh chhodo"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Aasan cutting, kam samay mein kaam ho jata",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "AI clip tg-1115-0911-3.mp4 0.0-4.0s: Aasan cutting, kam samay mein kaam ho jata"
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Smooth finish, de‑shuttering mein koi jhanjhat nahi",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "AI clip tg-1115-0911-1.mp4 0.0-4.0s: Smooth finish, de‑shuttering mein koi jhanjhat nahi"
+    },
+    {
+      "clip": 3,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Sheet dhoye, reuse karo, cost kam",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "AI clip tg-1114-0839-3.mp4 0.0-4.0s: Sheet dhoye, reuse karo, cost kam"
+    },
+    {
+      "clip": 3,
+      "start": 4.0,
+      "end": 6.0,
+      "vo": "PP hi sahi",
+      "text1": "",
+      "text2": "",
+      "_len": 2.06,
+      "_promised": "AI clip tg-1114-0839-3.mp4 4.0-6.0s: PP hi sahi"
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Ply ka kharcha har slab pe badhta? VAJRA PP sheet se bachao!\nEk haath se lift, smooth finish, reuse karo – sahi handling ke saath.\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork | 83050 70160\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": false,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "A man in a safety vest holding a stack of brown, damaged wooden plywood sheets with text overlays 'Ply ka kharcha?' and 'PP se bachao'.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": false,
+        "seen": "Two frames showing construction workers sitting on bricks and drinking tea from metal cups, with text 'kam samay mein'.",
+        "problem": "Promised an AI clip showing 'Aasan cutting' (easy cutting), but the visual shows workers resting/drinking tea instead of cutting or using the sheet."
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "Close-up of a plain light-grey sheet with water droplets on it, with text 'de-shuttering mein koi jhanjhat nahi'.",
+        "problem": ""
+      },
+      {
+        "n": 4,
+        "match": true,
+        "seen": "Stacks of plain light-grey hollow PP sheets lying on the ground next to bamboo sticks, with text 'Sheet dhoye,'.",
+        "problem": ""
+      },
+      {
+        "n": 5,
+        "match": true,
+        "seen": "Stacks of plain light-grey hollow PP sheets lying on the ground, with text 'PP hi sahi'.",
+        "problem": ""
+      }
+    ],
+    "issues": [
+      "Scene 2 does not match the promised content: it shows workers drinking tea instead of the promised 'Aasan cutting' AI clip."
+    ]
+  },
+  "review_line": "⚠️ Reviewer: script se alag hai, dhyan se dekho.\nScene 2: Promised an AI clip showing 'Aasan cutting' (easy cutting), but the visual shows workers resting/drinking tea instead of cutting or using the sheet.\nScene 2 does not match the promised content: it shows workers drinking tea instead of the promised 'Aasan cutting' AI clip.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ⚠️ Reviewer: script se alag hai, dhyan se dekho. | Scene 2: Promised an AI clip showing 'Aasan cutting' (easy cutting), but the visual shows workers resting/drinking tea instead of cutting or using the sheet. | Scene 2 does not match the promised content: it shows workers drinking tea instead of the promised 'Aasan cutting' AI clip."
+  ],
+  "seconds": 21.8,
+  "note": "RECUT of a winning reel (33599 FB plays). Keep the strongest moments but use a NEW hook (not: Har project mein ply badalne ka jhanjhat chhoriye aur VAJRA PP shuttering sheet apnaiye.), new voice lines, different segment order. Angle: money / repeat ply cost",
+  "who": "growth",
+  "files": [
+    "assets/clips/tg-1115-1708-1.mp4",
+    "assets/clips/tg-1115-0911-3.mp4",
+    "assets/clips/tg-1115-0911-1.mp4",
+    "assets/clips/tg-1114-0839-3.mp4"
+  ]
+}
