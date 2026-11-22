@@ -101,7 +101,10 @@ def muse_prompt(photo_desc, action, line):
 def need():
     q = load(QUEUE, {"posts": []}); jb = load(JOBS, {"jobs": [], "batches": {}})
     pend = sum(1 for p in q["posts"] if p.get("video") and not p.get("posted"))
-    gen = sum(1 for b in jb["batches"].values() if b.get("status") == "waiting")
+    # 22 Nov: a finished batch keeps status 'waiting' (gen_build tracks 'built' in its own state), so count only batches
+    # that still have unfinished clips; the old count blocked all planning since 16 Nov.
+    open_b = {j["batch"] for j in jb["jobs"] if j.get("status") == "todo"}
+    gen = sum(1 for k, b in jb["batches"].items() if b.get("status") == "waiting" and k in open_b)
     today = datetime.datetime.now(IST).date().isoformat()
     started = [b for b in jb["batches"].values() if b.get("created", "").startswith(today)]
     print(f"pending reels {pend}, generating {gen}, started today {len(started)}")
