@@ -286,7 +286,10 @@ def main():
             sc.append({"start": tt, "end": tt + ln, "vo": s.get("vo", ""), "text": f"{s.get('text1','')} / {s.get('text2','')}",
                        "promised": s.get("_promised") or f"clip {s.get('clip')} {s.get('start')}-{s.get('end')}s: " + s.get("vo", "")})
             tt += ln
-        rv = review_reel.review(final, sc, work)
+        try:
+            rv = review_reel.review(final, sc, work)
+        except Exception:   # 22 Nov: Gemini 429/503 left reels unchecked; wait and try once more
+            import time; time.sleep(90); rv = review_reel.review(final, sc, work)
         p["review"] = rv; p["review_line"] = review_reel.summary(rv)
     except Exception as e:
         p["review_line"] = f"⚠️ Reviewer nahi chala: {str(e)[:120]}"

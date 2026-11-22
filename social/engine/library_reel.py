@@ -144,7 +144,7 @@ def queue_or_send(rid):
     it = next(i for i in pend["items"] if i["id"] == rid)
     # owner 9 Nov (autopilot): reviewer notes (⚠) no longer need a tap. Only a planner CHECK (price / claim / unusable) asks.
     # 22 Nov: a reviewer note about garbled/overlapping text or a broken frame is a visible defect: owner approval card, not auto
-    defect = re.search(r"(?i)garbled|overlapping|stray text|unreadable|cut off|black (screen|frame)|no (voice|audio)|silent", it.get("title", ""))
+    defect = re.search(r"(?i)garbled|overlapping|stray text|unreadable|cut off|black (screen|frame)|no (voice|audio)|silent|Reviewer nahi chala|mismatch|contradict", it.get("title", ""))
     if "CHECK:" not in it.get("title", "") and not defect:
         it["status"] = "approved"; it["by"] = "auto"; tg.add_to_queue(it)
         q = json.load(open(os.path.join(ROOT, "social", "queue.json"), encoding="utf-8"))

@@ -706,14 +706,6 @@
       "video": "https://vajraformwork.vercel.app/social/reel-real-1122-1901.mp4",
       "ai": true,
       "evening": true
-    },
-    {
-      "id": "reel-real-1122-2017",
-      "caption": "captions/reel-real-1122-2017.txt",
-      "posted": "",
-      "video": "https://vajraformwork.vercel.app/social/reel-real-1122-2017.mp4",
-      "ai": true,
-      "evening": true
     }
   ],
   "hold": [
@@ -809,6 +801,15 @@
       "real": true,
       "evening": true,
       "held": "22 Nov: garbled overlapping hook text ('Ply ka kharcha lho', old burned-in text under new) + grey sheets in the ply-problem scene"
+    },
+    {
+      "id": "reel-real-1122-2017",
+      "caption": "captions/reel-real-1122-2017.txt",
+      "posted": "",
+      "video": "https://vajraformwork.vercel.app/social/reel-real-1122-2017.mp4",
+      "ai": true,
+      "evening": true,
+      "held": "22 Nov frame check: voice says one man lifts it while 3-4 men carry one sheet; hook is a calculator, not ply pain"
     }
   ],
   "stories": [
