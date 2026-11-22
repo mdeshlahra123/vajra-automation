@@ -1,5 +1,10 @@
 name: post
 on:
+  # 22 Nov (FB 1M-views challenge): two EXTRA reel slots on GitHub's schedule, 12:30 + 16:00 IST (type extra;
+  # daily-post.ps1 posts only 10-22 IST, max 4 posts a day, never the last reel). Late GitHub runs are harmless.
+  schedule:
+    - cron: '0 7 * * *'
+    - cron: '30 10 * * *'
   # Started by cron-job.org at 09:30 (reel) and 19:30 (image) IST. GitHub's own schedule was removed: it ran hours late and crossed midnight.
   workflow_dispatch:
     inputs:
@@ -37,10 +42,10 @@ jobs:
         shell: pwsh
         run: |
           $type = '${{ github.event.inputs.type }}'
-          if (-not $type) { $type = if ('${{ github.event.schedule }}' -eq '23 4 * * *') { 'reel' } else { 'image' } }
+          if (-not $type) { $type = 'extra' }   # schedule runs = extra reel slots
           if ('${{ github.event.inputs.dryrun }}' -eq 'true') { ./social/daily-post.ps1 -Type $type -DryRun } else { ./social/daily-post.ps1 -Type $type }
       - name: Tell the group if nothing was posted
-        if: github.event.inputs.dryrun != 'true'
+        if: github.event.inputs.dryrun != 'true' && github.event_name != 'schedule'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -57,7 +62,7 @@ jobs:
           YT_TOKEN: ${{ secrets.YT_TOKEN }}
         run: python3 social/yt_upload.py
       - name: Unique daily Story (not a copy of the post)
-        if: github.event.inputs.dryrun != 'true'
+        if: github.event.inputs.dryrun != 'true' && github.event_name != 'schedule'
         continue-on-error: true
         env:
           WEBSITE_TOKEN: ${{ secrets.WEBSITE_TOKEN }}

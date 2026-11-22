@@ -4,6 +4,8 @@ name: library-reel
 on:
   schedule:
     - cron: '30 6 * * *'
+    - cron: '30 1 * * *'    # 22 Nov challenge: 07:00 IST
+    - cron: '30 11 * * *'   # 22 Nov challenge: 17:00 IST
   workflow_dispatch:
     inputs:
       force: { description: "make one even if 4+ reels pending", required: false, default: "false" }

@@ -292,7 +292,8 @@ def main():
         p["review_line"] = f"⚠️ Reviewer nahi chala: {str(e)[:120]}"
     log.append("review: " + p["review_line"].replace("\n", " | "))
     os.makedirs(A("social", "engine", "plans"), exist_ok=True)
-    p.update(build_log=log, seconds=round(total, 1), note=a.note, who=a.who)
+    p.update(build_log=log, seconds=round(total, 1), note=a.note, who=a.who,
+             files=[f.strip() for f in a.files.split(",") if f.strip() and not f.strip().startswith("social/media/")])
     json.dump(p, open(A("social", "engine", "plans", f"{rid}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     sys.path.insert(0, A("social")); import caption_fix; p["caption"] = caption_fix.fix(p["caption"]); open(A("social", "captions", f"{rid}.txt"), "w", encoding="utf-8").write(p["caption"].strip())
     if any("CHECK:" in l for l in log):   # polish self-review failed: owner must look before it posts

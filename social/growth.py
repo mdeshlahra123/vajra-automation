@@ -1,4 +1,4 @@
-﻿"""VAJRA growth loop (owner, 6 Nov: 'completely autopilot'). Daily 18:00 IST via growth.yml, before the 19:30 post.
+"""VAJRA growth loop (owner, 6 Nov: 'completely autopilot'). Daily 18:00 IST via growth.yml, before the 19:30 post.
   1 MEASURE  : FB plays / watch / followers / comments + IG views / reach for every posted reel (perf history in social/perf.json)
   2 DIAGNOSE : each reel vs the median of the last 14; angle of every hook; tired angles; repeated hooks; winners
   3 DECIDE   : free LLM chain (Groq gpt-oss-120b -> Gemini free -> rules) picks the next angles, hooks to avoid,
@@ -18,6 +18,8 @@ P = lambda *a: os.path.join(HERE, *a)
 load = lambda f, d: json.load(open(P(f), encoding="utf-8")) if os.path.exists(P(f)) else d
 save = lambda f, o: json.dump(o, open(P(f), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 NOW = datetime.datetime.now(datetime.timezone.utc)
+# 22 Nov: Facebook monetization challenge (1M views on new posts). social/challenge.json = start, end, target, offset.
+CH = json.load(open(os.path.join(HERE, "challenge.json"), encoding="utf-8")) if os.path.exists(os.path.join(HERE, "challenge.json")) else None
 IST = NOW + datetime.timedelta(hours=5, minutes=30)
 ANGLES = ["ply problem (breaks/swells/waste)", "money / repeat ply cost", "one man lifts / light", "wash and reuse",
           "smooth finish (column/slab)", "site use demo (column/beam/slab)", "contractor story / skit", "question / myth-buster",
@@ -48,7 +50,7 @@ def measure():
     tok = {"access_token": pt} if pt else {}
     fb = []
     try:
-        vids = G(f"{tools.PAGE}/videos", fields="id,created_time,description,length", limit=30, **tok)["data"]
+        vids = G(f"{tools.PAGE}/videos", fields="id,created_time,description,length", limit=100 if CH else 30, **tok)["data"]
     except Exception as e:   # Meta down / rate limited: decide from the last saved numbers
         print("using cached perf:", e)
         rows = sorted(cache.values(), key=lambda r: r["t"], reverse=True)[:30]
@@ -114,6 +116,9 @@ def match_queue(fb):
 def decide(table, pending, history, plan_old):
     ask = f"""You are the growth manager for VAJRA (PP shuttering sheets, Chhattisgarh) on Facebook/Instagram reels.
 Main metric: Facebook plays at 48h+ (most reach), then followers gained, comments, watch seconds.
+Proven on this page (frame-checked 22 Nov): reels that OPEN on an AI photoreal PAIN scene (wet broken brown ply, men smashing ply,
+heavy carrying, rain/mud) got 100K-300K plays; cartoon characters, talking heads, educational tips (cover block, timing, myths) and
+static real clips got 1K-6K. Judge by the plays column, not by whether footage is AI or real.
 Allowed reel angles: {ANGLES}
 Posted reels, newest first (age_h = hours since posting; judge only age_h >= 48):
 {json.dumps(table, ensure_ascii=False)}
@@ -142,6 +147,29 @@ Decide, returning JSON only:
     used = [r.get("angle") for r in table[:2]]
     return {"angles": {}, "diagnosis": "LLM unavailable; rules used.", "next_angles": [a for a in ANGLES if a not in used][:3],
             "avoid_hooks": [r["hook"] for r in table[:10]], "hook_ideas": [], "evening_pick": None, "recut": None, "ask_owners": None}, "rules"
+
+
+def sources(rid):
+    """original library clips/photos of a reel (plan 'files', or the library notes in its plan note); None if not all found."""
+    try:
+        p = json.load(open(P("engine", "plans", rid + ".json"), encoding="utf-8"))
+        lib = json.load(open(os.path.join(ROOT, "assets", "clips", "library.json"), encoding="utf-8"))
+    except Exception:
+        return None
+    if p.get("files"):
+        return p["files"]
+    note = p.get("note", "")
+    if "items: " not in note:
+        return None
+    out = []
+    for it in (x.strip() for x in note.split("items: ", 1)[1].split("; ")):
+        if it.endswith(".jpg") and os.path.exists(os.path.join(ROOT, "assets", "photos", it)):
+            out.append("assets/photos/" + it); continue
+        k = it if it in lib else next((k for k, v in lib.items() if isinstance(v, dict) and v.get("note") and (v["note"] == it or (len(it) > 25 and v["note"].startswith(it)))), None)
+        if not k or not os.path.exists(os.path.join(ROOT, "assets", "clips", k)):
+            return None
+        out.append("assets/clips/" + k)
+    return out or None
 
 
 def tg(text):
@@ -207,16 +235,20 @@ def main():
     # 3 re-cut a winner (max one every 3 days, each reel once)
     rc = d.get("recut")
     last_rc = max(st["recut"].values() or ["2000-01-01"])
+    gap = 1 if CH and IST.date().isoformat() <= CH["end"] else 3   # challenge: a winner re-cut every day
+    fresh_rc = lambda i: i not in st["recut"] or (CH and (IST.date() - datetime.date.fromisoformat(st["recut"][i])).days >= 7)
     cand = next((r for r in mature if r.get("id") == rc), None)
     if not cand:   # rules: biggest winner 10+ days old, not yet re-cut
-        cand = next((r for r in sorted(mature, key=lambda r: -r["plays"]) if r.get("id") and r["age_h"] >= 240
-                     and r["plays"] >= 2 * median and r["id"] not in st["recut"]), None)
-    if cand and cand.get("id") not in st["recut"] and (IST.date() - datetime.date.fromisoformat(last_rc)).days >= 3:
-        src_mp4 = P("media", cand["id"] + ".mp4")
-        if os.path.exists(src_mp4) and not DRY:
+        cand = next((r for r in sorted(list(mature) + [v for v in perf.values() if v.get("id") and v.get("plays")], key=lambda r: -r["plays"])
+                     if r.get("id") and r.get("age_h", 0) >= (96 if CH else 240) and r["plays"] >= 2 * median and fresh_rc(r["id"])
+                     and sources(r["id"])), None)
+    if cand and fresh_rc(cand.get("id")) and (IST.date() - datetime.date.fromisoformat(last_rc)).days >= gap:
+        src = sources(cand["id"])
+        if src and not DRY:
             note = (f"RECUT of a winning reel ({cand['plays']} FB plays). Keep the strongest moments but use a NEW hook (not: {cand['hook']}), "
                     f"new voice lines, different segment order. Angle: {plan['next_angles'][0] if plan['next_angles'] else ''}")
-            cmd = [sys.executable, P("engine", "make_real.py"), "--files", "social/media/" + cand["id"] + ".mp4", "--note", note, "--who", "growth"]
+            cmd = [sys.executable, P("engine", "make_real.py"), "--files", ",".join(src), "--note", note, "--who", "growth",
+                   "--order", "same story order as the winner (keep the items in the given order)"]
             if cand.get("ai"): cmd.append("--ai")
             out = subprocess.run(cmd, capture_output=True, text=True); print(out.stdout[-800:], out.stderr[-800:])
             rid = next((l.split()[1] for l in out.stdout.splitlines() if l.startswith("REEL ")), None)
@@ -224,7 +256,7 @@ def main():
                 import library_reel; library_reel.queue_or_send(rid)
                 st["recut"][cand["id"]] = IST.strftime("%Y-%m-%d"); changes.append(f"Winner {cand['id']} ({cand['plays']} plays) ka naya cut bana: {rid}")
     # 4 keep the queue full
-    if len(pend) < 3 and not DRY:
+    if len(pend) < (6 if CH and IST.date().isoformat() <= CH["end"] else 3) and not DRY:
         out = subprocess.run([sys.executable, P("engine", "library_reel.py"), "--force"], capture_output=True, text=True)
         m = re.search(r"RECIPE (.+?) ->", out.stdout)
         if m: changes.append(f"Queue patli thi ({len(pend)} reels): nayi reel banai ({m.group(1)})")
@@ -232,6 +264,19 @@ def main():
     ao = d.get("ask_owners")
     if ao and (not st["asked"] or (IST.date() - datetime.date.fromisoformat(st["asked"])).days >= 3):
         tg("🎥 " + ao); st["asked"] = IST.strftime("%Y-%m-%d")
+    # 5b challenge tracker: one Telegram line a day (plays on reels posted since the start + offset calibrated to the owner's number)
+    if CH and IST.date().isoformat() <= CH["end"] and st.get("ch_day") != IST.strftime("%Y-%m-%d"):
+        rows = [r for r in perf.values() if r.get("t", "") >= CH["start"]]
+        tot = sum(r.get("plays") or 0 for r in rows) + CH.get("offset", 0)
+        left = (datetime.date.fromisoformat(CH["end"]) - IST.date()).days + 1
+        need = max(0, CH["target"] - tot); prev = st.get("ch_total")
+        top = sorted([r for r in rows if r.get("age_h", 999) <= 72], key=lambda r: -(r.get("plays") or 0))[:3]
+        tg(f"🏁 FB challenge: {tot:,} / {CH['target']:,} views ({100 * tot // CH['target']}%)\n"
+           + (f"Pichhle din: +{tot - prev:,}\n" if prev else "")
+           + f"{left} din baaki: roz {need // max(1, left):,} chahiye\n"
+           + ("Best naye reels: " + "; ".join(f"{r['hook'][:35]} ({r['plays']:,})" for r in top) + "\n" if top else "")
+           + "Har nayi reel 2-3 contractor WhatsApp/FB groups mein share karein (pehle 1 ghante mein).")
+        st["ch_day"] = IST.strftime("%Y-%m-%d"); st["ch_total"] = tot
     # 6 report: only on change; weekly summary on Sunday
     if changes:
         tg("📈 Growth update\n" + (plan["diagnosis"] + "\n\n" if plan["diagnosis"] else "") + "\n".join("• " + c for c in changes))

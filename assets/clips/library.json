@@ -25,14 +25,16 @@
   "note": "AI/Flow: broken water-soaked brown plywood debris (ply problem)",
   "flow": true,
   "secs": 7.9,
-  "added": "2026-10-31"
+  "added": "2026-10-31",
+  "pain": true
  },
  "ai-worker-worried.mp4": {
   "who": "MrBeast",
   "note": "AI/Flow: worried worker in vest at ply site (ply problem)",
   "flow": true,
   "secs": 7.9,
-  "added": "2026-10-31"
+  "added": "2026-10-31",
+  "pain": true
  },
  "beambox-pp-ground-1.mp4": {
   "who": "owner",
@@ -69,35 +71,40 @@
   "note": "AI/Flow: two labourers struggle to carry a heavy brown plywood board (has audio)",
   "flow": true,
   "secs": 7.9,
-  "added": "2026-11-02"
+  "added": "2026-11-02",
+  "pain": true
  },
  "ai-labour-tired.mp4": {
   "who": "MrBeast",
   "note": "AI/Flow: tired labourer sitting by brown plywood, wiping sweat",
   "flow": true,
   "secs": 7.9,
-  "added": "2026-11-02"
+  "added": "2026-11-02",
+  "pain": true
  },
  "ai-contractor-concern.mp4": {
   "who": "MrBeast",
   "note": "AI/Flow: contractor in helmet walking past brown plywood stacks, concerned",
   "flow": true,
   "secs": 7.9,
-  "added": "2026-11-02"
+  "added": "2026-11-02",
+  "pain": true
  },
  "ai-ply-waste-pile.mp4": {
   "who": "MrBeast",
   "note": "AI/Flow: pile of broken brown plywood in a half-built brick house",
   "flow": true,
   "secs": 7.9,
-  "added": "2026-11-02"
+  "added": "2026-11-02",
+  "pain": true
  },
  "tg-1104-0827-1.mp4": {
   "who": "MrBeast",
   "note": "FLOW AI clip (owner, 4 Nov)",
   "flow": true,
   "secs": 7.9,
-  "added": "2026-11-04"
+  "added": "2026-11-04",
+  "pain": true
  },
  "tg-1104-0827-2.mp4": {
   "who": "MrBeast",
@@ -111,21 +118,24 @@
   "note": "FLOW AI clip (owner, 4 Nov)",
   "flow": true,
   "secs": 7.9,
-  "added": "2026-11-04"
+  "added": "2026-11-04",
+  "pain": true
  },
  "tg-1104-0827-4.mp4": {
   "who": "MrBeast",
   "note": "FLOW AI clip (owner, 4 Nov)",
   "flow": true,
   "secs": 7.9,
-  "added": "2026-11-04"
+  "added": "2026-11-04",
+  "pain": true
  },
  "tg-1105-0922-1.mp4": {
   "who": "MrBeast",
   "note": "REAL: stack of used damaged brown plywood sheets at construction site",
   "flow": false,
   "secs": 7.9,
-  "added": "2026-11-05"
+  "added": "2026-11-05",
+  "pain": true
  },
  "tg-1105-0922-2.mp4": {
   "who": "MrBeast",
@@ -144,16 +154,20 @@
  "tg-1106-1853-1.mp4": {
   "who": "MrBeast",
   "note": "REAL: grey VAJRA sheet stacked on a muddy construction site during rain",
-  "flow": false,
+  "flow": true,
   "secs": 7.9,
-  "added": "2026-11-06"
+  "added": "2026-11-06",
+  "pain": true,
+  "tag_note": "22 Nov: AI-looking rain scene, opened the 300K reel; used as a hook"
  },
  "tg-1106-1853-2.mp4": {
   "who": "MrBeast",
   "note": "REAL: workers unloading grey VAJRA sheets from a truck at a construction site",
-  "flow": false,
+  "flow": true,
   "secs": 7.9,
-  "added": "2026-11-06"
+  "added": "2026-11-06",
+  "answer": true,
+  "tag_note": "22 Nov: AI-looking unloading scene from the 300K reel"
  },
  "tg-1106-1853-3.mp4": {
   "who": "MrBeast",
@@ -244,7 +258,8 @@
   "note": "AI: AI-generated video showing labour handling grey VAJRA PP hollow shuttering sheets with garbled text",
   "flow": true,
   "secs": 16.1,
-  "added": "2026-11-10"
+  "added": "2026-11-10",
+  "weak": "not VAJRA: a meme clip of a woman saying WANT (frame check 22 Nov)"
  },
  "tg-1111-0037-1.mp4": {
   "who": "MrBeast",
@@ -258,7 +273,8 @@
   "note": "AI (Flow, long-1111 shots 1-5): labour installing grey VAJRA sheet on site",
   "flow": true,
   "secs": 15.7,
-  "added": "2026-11-11"
+  "added": "2026-11-11",
+  "answer": true
  },
  "tg-1112-0909-1.mp4": {
   "who": "MrBeast",
@@ -296,7 +312,8 @@
   "flow": true,
   "secs": 9.9,
   "added": "2026-11-13",
-  "skit": "site meeting discussing material costs"
+  "skit": "site meeting discussing material costs",
+  "answer": true
  },
  "tg-1113-2148-1.mp4": {
   "who": "MrBeast",
@@ -345,14 +362,16 @@
   "secs": 37.9,
   "added": "2026-11-13",
   "series": "S6",
-  "skit": "S6"
+  "skit": "S6",
+  "weak": "cartoon characters (cartoon reels got about 1K plays)"
  },
  "tg-1114-0839-1.mp4": {
   "who": "MrBeast",
   "note": "AI: contractor and labour carrying grey VAJRA sheet on construction site",
   "flow": true,
   "secs": 9.9,
-  "added": "2026-11-14"
+  "added": "2026-11-14",
+  "answer": true
  },
  "tg-1114-0839-2.mp4": {
   "who": "MrBeast",
@@ -409,6 +428,7 @@
   "note": "AI: contractors discussing grey VAJRA sheets and brown ply at a construction site",
   "flow": true,
   "secs": 29.9,
-  "added": "2026-11-15"
+  "added": "2026-11-15",
+  "answer": true
  }
 }

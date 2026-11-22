@@ -1,0 +1,7 @@
+{
+ "what": "Facebook monetization challenge: 1M views on posts made since the start (owner 22 Nov). start is estimated from the data; offset makes our sum match the owner's 315K on 22 Nov.",
+ "start": "2026-11-10",
+ "end": "2026-12-08",
+ "target": 1000000,
+ "offset": 11816
+}

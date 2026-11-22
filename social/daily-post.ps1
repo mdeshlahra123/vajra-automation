@@ -1,4 +1,4 @@
-﻿param([ValidateSet("any","reel","image","trial")][string]$Type = "any", [string]$Id = "", [switch]$DryRun)
+﻿param([ValidateSet("any","reel","image","trial","extra")][string]$Type = "any", [string]$Id = "", [switch]$DryRun)
 # VAJRA daily poster: Instagram + Facebook together, from social\queue.json.
 # -Type reel  = next unposted reel (morning task), -Type image = next unposted post (night task).
 # -Id xyz    = force-post specific item by id, ignoring queue order.
@@ -39,6 +39,15 @@ if ($Id) {
   if ($Type -eq "reel" -and @($q.trials | Where-Object { -not $_.posted -and $_.video }).Count) { $morning = $true; $Type = "trial" }   # morning: trial pool first, else a queue reel posted as trial
   if ($Type -eq "trial") { $pending = @($q.trials | Where-Object { -not $_.posted -and $_.video }) }   # extra daily Trial Reel from the trial pool (owner 31 Oct)
   $all = $pending
+  # 22 Nov (FB 1M-views challenge): extra reel slots 12:30 + 16:00 IST. Max 4 posts a day, only 10-22 IST, never takes the last reel (kept for 19:30).
+  if ($Type -eq "extra") {
+    $istNow = [DateTime]::UtcNow.AddHours(5.5); $td = $istNow.ToString("yyyy-MM-dd")
+    $nToday = @($q.posts | Where-Object { [string]$_.posted -eq $td }).Count + @($q.trials | Where-Object { [string]$_.posted -eq $td }).Count
+    if ($istNow.Hour -lt 10 -or $istNow.Hour -ge 22) { Log "SKIP: extra slot outside 10:00-22:00 IST"; exit 0 }
+    if ($nToday -ge 4) { Log "SKIP: extra slot, already $nToday posts today"; exit 0 }
+    $pending = @($all | Where-Object { $_.video })
+    if ($pending.Count -le 1) { Log "SKIP: extra slot, only $($pending.Count) reel left (kept for 19:30)"; exit 0 }
+  }
   if ($Type -eq "reel")  { $pending = $pending | Where-Object { $_.video -and -not $_.evening } }
   if ($Type -eq "image") { $pending = $pending | Where-Object { -not $_.video } }
   $item = $pending | Select-Object -First 1
@@ -70,9 +79,9 @@ if (($Type -eq "reel" -or $morning) -and -not $DryRun -and $q.stories) {
 # Skip guards when force-posting with -Id
 if (-not $Id) {
   if ($Type -eq "trial" -and -not $DryRun -and $item) { $td = [DateTime]::UtcNow.AddHours(5.5).ToString("yyyy-MM-dd"); if (@($q.trials | Where-Object { [string]$_.posted -eq $td }).Count) { Log "SKIP: trial already posted today"; exit 0 } }
-  if ($Type -ne "any" -and $Type -ne "trial" -and -not $DryRun -and $item) {
+  if ($Type -ne "any" -and $Type -ne "trial" -and $Type -ne "extra" -and -not $DryRun -and $item) {
     $today = [DateTime]::UtcNow.AddHours(5.5).ToString("yyyy-MM-dd")
-    $done = $q.posts | Where-Object { $_.posted -and ([string]$_.posted -eq $today) -and $(if ($Type -eq "reel") { $_.video -and $_.slot -ne "evening" } else { (-not $_.video) -or $_.slot -eq "evening" }) }
+    $done = $q.posts | Where-Object { $_.posted -and ([string]$_.posted -eq $today) -and $(if ($Type -eq "reel") { $_.video -and $_.slot -notin @("evening","extra") } else { (-not $_.video) -or $_.slot -eq "evening" }) }
     if ($done) { Log "SKIP: $Type already posted today ($today IST): $($done[0].id)"; exit 0 }
   }
 }
@@ -163,6 +172,7 @@ try {
 if ($igOk) {
   $item.posted = [DateTime]::UtcNow.AddHours(5.5).ToString("yyyy-MM-dd")
 if ($Type -eq "image") { $item | Add-Member -NotePropertyName slot -NotePropertyValue "evening" -Force }
+if ($Type -eq "extra") { $item | Add-Member -NotePropertyName slot -NotePropertyValue "extra" -Force }
   SaveQ $q
   $left = ($q.posts | Where-Object { -not $_.posted }).Count
   Log "  DONE. $left posts left in queue."
