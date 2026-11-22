@@ -361,3 +361,8 @@
 2026-11-21 14:08    IG OK https://www.instagram.com/reel/DgAaLCwCblT/
 2026-11-21 14:08    FB OK video 1691490545692223
 2026-11-21 14:08    DONE. 6 posts left in queue.
+2026-11-22 04:07  POSTING reel-gen-1116-0146
+2026-11-22 04:07    TRIAL reel (non-followers first, auto-share if it performs)
+2026-11-22 04:08    IG OK https://www.instagram.com/reel/DgB6VA3mcor/
+2026-11-22 04:08    FB OK video 1864344101361798
+2026-11-22 04:08    DONE. 7 posts left in queue.
