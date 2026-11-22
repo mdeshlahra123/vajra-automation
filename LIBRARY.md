@@ -1,5 +1,5 @@
 # VAJRA media library
-_Auto-updated 21 Nov 2026 20:38 IST by social/build_library.py._
+_Auto-updated 22 Nov 2026 20:35 IST by social/build_library.py._
 
 One place that lists every photo and clip in the library. Reels are built from the clips below (library_reel.py / make_real.py). Telegram media the owners send is added here automatically (save-photo / make-real workflows). Web view: https://vajraformwork.vercel.app/social/library/
 
@@ -28,8 +28,8 @@ One place that lists every photo and clip in the library. Reels are built from t
 | `assets/clips/tg-1105-0922-1.mp4` | clip | 7.9s ✅ usable | REAL: stack of used damaged brown plywood sheets at construction site |
 | `assets/clips/tg-1105-0922-2.mp4` | clip | 7.9s ✅ usable | REAL: labour handling stacked brown plywood sheets on a construction s |
 | `assets/clips/tg-1105-0922-3.mp4` | clip | 7.9s ✅ usable | REAL: smooth concrete column showcasing the neat finish achieved with  |
-| `assets/clips/tg-1106-1853-1.mp4` | clip | 7.9s ✅ usable | REAL: grey VAJRA sheet stacked on a muddy construction site during rai |
-| `assets/clips/tg-1106-1853-2.mp4` | clip | 7.9s ✅ usable | REAL: workers unloading grey VAJRA sheets from a truck at a constructi |
+| `assets/clips/tg-1106-1853-1.mp4` | AI/Flow | 7.9s ✅ usable | REAL: grey VAJRA sheet stacked on a muddy construction site during rai |
+| `assets/clips/tg-1106-1853-2.mp4` | AI/Flow | 7.9s ✅ usable | REAL: workers unloading grey VAJRA sheets from a truck at a constructi |
 | `assets/clips/tg-1106-1853-3.mp4` | clip | 7.9s ✅ usable | REAL: labour tying rebar on a slab formwork at a construction site |
 | `assets/clips/tg-1107-0838-1.mp4` | clip | 7.9s ✅ usable | REAL: labour installing grey VAJRA shuttering sheets on a concrete col |
 | `assets/clips/tg-1107-0838-2.mp4` | clip | 7.9s ✅ usable | REAL: worker cutting grey VAJRA sheet with circular saw |
