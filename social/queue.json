@@ -708,6 +708,14 @@
       "evening": true
     },
     {
+      "id": "reel-studio-1122-1920",
+      "caption": "captions/reel-studio-1122-1920.txt",
+      "posted": "",
+      "video": "https://vajraformwork.vercel.app/social/reel-studio-1122-1920.mp4",
+      "ai": true,
+      "evening": true
+    },
+    {
       "id": "reel-gen-1122-2045",
       "caption": "captions/reel-gen-1122-2045.txt",
       "posted": "",

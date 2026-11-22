@@ -2,5 +2,9 @@
  "vajra-s1": {
   "status": "queued",
   "id": "reel-studio-s1"
+ },
+ "vajra-1122-1920": {
+  "status": "queued",
+  "id": "reel-studio-1122-1920"
  }
 }
