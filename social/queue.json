@@ -662,10 +662,33 @@
       "yt": "9FvyBb5fwqM"
     },
     {
+      "id": "reel-gen-1122-2032",
+      "caption": "captions/reel-gen-1122-2032.txt",
+      "posted": "",
+      "video": "https://vajraformwork.vercel.app/social/reel-gen-1122-2032.mp4",
+      "ai": true
+    },
+    {
+      "id": "reel-real-1122-1901",
+      "caption": "captions/reel-real-1122-1901.txt",
+      "posted": "",
+      "video": "https://vajraformwork.vercel.app/social/reel-real-1122-1901.mp4",
+      "ai": true,
+      "evening": true
+    },
+    {
       "id": "reel-studio-s1",
       "caption": "captions/reel-studio-s1.txt",
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-studio-s1.mp4",
+      "ai": true,
+      "evening": true
+    },
+    {
+      "id": "reel-studio-1122-1920",
+      "caption": "captions/reel-studio-1122-1920.txt",
+      "posted": "",
+      "video": "https://vajraformwork.vercel.app/social/reel-studio-1122-1920.mp4",
       "ai": true,
       "evening": true
     },
@@ -698,30 +721,6 @@
       "image": "https://vajraformwork.vercel.app/social/v-n4-cage.jpg",
       "caption": "captions/n4-cage.txt",
       "posted": ""
-    },
-    {
-      "id": "reel-real-1122-1901",
-      "caption": "captions/reel-real-1122-1901.txt",
-      "posted": "",
-      "video": "https://vajraformwork.vercel.app/social/reel-real-1122-1901.mp4",
-      "ai": true,
-      "evening": true
-    },
-    {
-      "id": "reel-studio-1122-1920",
-      "caption": "captions/reel-studio-1122-1920.txt",
-      "posted": "",
-      "video": "https://vajraformwork.vercel.app/social/reel-studio-1122-1920.mp4",
-      "ai": true,
-      "evening": true
-    },
-    {
-      "id": "reel-gen-1122-2045",
-      "caption": "captions/reel-gen-1122-2045.txt",
-      "posted": "",
-      "video": "https://vajraformwork.vercel.app/social/reel-gen-1122-2045.mp4",
-      "ai": true,
-      "evening": true
     }
   ],
   "hold": [
@@ -826,6 +825,15 @@
       "ai": true,
       "evening": true,
       "held": "22 Nov frame check: voice says one man lifts it while 3-4 men carry one sheet; hook is a calculator, not ply pain"
+    },
+    {
+      "id": "reel-gen-1122-2045",
+      "caption": "captions/reel-gen-1122-2045.txt",
+      "posted": "",
+      "video": "https://vajraformwork.vercel.app/social/reel-gen-1122-2045.mp4",
+      "ai": true,
+      "evening": true,
+      "held": "22 Nov: says 'Ye plywood roz roz tut ta hai' (exaggerated ply-breaking claim, like the banned 'har baar toot')"
     }
   ],
   "stories": [

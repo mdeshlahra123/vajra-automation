@@ -990,13 +990,14 @@
       "caption": "captions/reel-gen-1122-2032.txt",
       "title": "CHECK: Readable text/logos (VAJRA) are printed on the grey sheets in Frame 3. · Muse reel: Monsoon Ply Problem to VAJRA Light Solution",
       "position": "end",
-      "status": "sent",
-      "by": "owner",
+      "status": "approved",
+      "by": "kiro (frame check)",
       "at": "2026-11-22 20:55",
       "ai": true,
       "skit": true,
       "msg_id": 1247,
-      "sent_at": "2026-11-22 20:56"
+      "sent_at": "2026-11-22 20:56",
+      "publish": "todo"
     },
     {
       "id": "reel-gen-1122-2045",

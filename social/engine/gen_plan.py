@@ -71,7 +71,7 @@ JSON only: {{"title":"","hook":"","clips":[{{"action":"","line":""}},{{"action":
 
 BANNED = re.compile(r"waterproof|paani|pani\b|barish|baarish|\brain\b|phool|keechad|₹|\brs\.?\s*\d|rupe", re.I)
 if CHALLENGE:
-    BANNED = re.compile(r"₹|\brs\.?\s*\d|rupe", re.I)
+    BANNED = re.compile(r"₹|\brs\.?\s*\d|rupe|(roz|har\s*din|daily|hamesha|baar\s*baar)\W+(\w+\W+){0,2}(toot|tut|kharab|sad|phat)|(toot|tut|kharab)\w*\s+(\w+\s+){0,2}(roz|har\s*din|hamesha)", re.I)
     PROMPT = PROMPT.replace("- No words: waterproof, paani, barish, rain, phool (water angle is resting). No brand name in speech except VAJRA.",
                             "- Water/rain is allowed (the sheet does not swell in water). No brand name in speech except VAJRA.")
 
