@@ -109,6 +109,12 @@ def health():
 
 
 def main():
+    # 22 Nov: a stale .git/index.lock (from 02:16, a killed git) made every reset below fail silently for days: the server ran
+    # old code and planned nothing. A lock older than 30 min with no git running is removed.
+    for rp in (REPO, DROP):
+        lk = os.path.join(rp, ".git", "index.lock")
+        if os.path.exists(lk) and time.time() - os.path.getmtime(lk) > 1800 and subprocess.run(["pgrep", "-x", "git"], capture_output=True).returncode:
+            os.remove(lk); log("removed stale git lock", lk)
     # read-only copy: always match GitHub exactly (a shallow sparse clone can't "pull" after history moves)
     git("fetch", "-q", "--depth", "1", "origin", "main", check=False, repo=REPO)
     git("reset", "-q", "--hard", "origin/main", check=False, repo=REPO)
