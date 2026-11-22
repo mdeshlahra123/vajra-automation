@@ -366,3 +366,5 @@
 2026-11-22 04:08    IG OK https://www.instagram.com/reel/DgB6VA3mcor/
 2026-11-22 04:08    FB OK video 1864344101361798
 2026-11-22 04:08    DONE. 7 posts left in queue.
+2026-11-22 13:13  POSTING reel-real-1102-1655
+2026-11-22 13:14    DRYRUN: IG upload OK (container 18134267446826022), not published. Next: reel-real-1102-1655
