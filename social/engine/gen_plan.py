@@ -17,6 +17,24 @@ QUEUE = os.path.join(ROOT, "social", "queue.json")
 TARGET, MAX_PER_DAY = 4, 4        # reels waiting; batches started per day (3 clips each -> 12 of Muse's 15 daily videos)
 SERIES_PER_DAY = 2                # owner 16 Nov: 2 Shuttering Ki Duniya episodes a day (fits the 2 post slots)
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+# 22 Nov: Facebook 1M-views challenge (to 8 Dec, knowledge in social/challenge.json). The FB winners (100K-300K plays) opened on a
+# photoreal PAIN scene (wet broken brown ply, men smashing ply off a slab, rain on a site, heavy carrying); the cartoon episodes got
+# about 1.5K. Until the end: no episodes, a fuller queue, clip 1 starts from a NEW Muse photo of a pain scene, and the water/rain
+# angle (the 300K winner) is open again (claims stay: no use counts, no price).
+CHALLENGE = datetime.date.today() <= datetime.date(2026, 12, 8)
+if CHALLENGE:
+    TARGET, SERIES_PER_DAY = 8, 0
+PAIN = [
+    "heavy monsoon rain on an Indian building site; a stack of brown plywood shuttering boards soaked, swollen and peeling at the edges, muddy ground, a worried contractor in a white shirt under an umbrella",
+    "two Indian labourers on a half-built slab hitting stuck brown plywood shuttering boards with long iron rods; the boards crack and splinter as they come down",
+    "a pile of broken, delaminated brown plywood shuttering boards thrown in a corner of a half-built brick house, dust in the sunlight",
+    "two tired Indian labourers struggling to carry one heavy wet brown plywood board across a muddy site, sweat on their faces",
+    "an Indian contractor in a helmet holding his head in his hands, sitting next to a stack of damaged brown plywood boards on a site",
+    "close-up of a brown plywood shuttering board peeling into layers after concrete, water dripping, a worker's hand pulling a loose layer",
+]
+def pain_image_prompt(scene):
+    return (f"Photorealistic vertical 9:16 photo, like a real phone photo on an Indian construction site, natural light: {scene}. "
+            "Plywood is brown wood. No grey sheets, no text, no letters, no logo, no watermark.")
 
 # start frames: real photos. Problem clips start from brown ply; answer clips from real VAJRA sheets / results.
 PROBLEM = {"ply-pile": "a pile of old broken brown plywood boards at an Indian site"}
@@ -52,6 +70,10 @@ Also write "hook": the caption's first line (Hinglish, max 9 words) and "title":
 JSON only: {{"title":"","hook":"","clips":[{{"action":"","line":""}},{{"action":"","line":""}},{{"action":"","line":""}}]}}"""
 
 BANNED = re.compile(r"waterproof|paani|pani\b|barish|baarish|\brain\b|phool|keechad|₹|\brs\.?\s*\d|rupe", re.I)
+if CHALLENGE:
+    BANNED = re.compile(r"₹|\brs\.?\s*\d|rupe", re.I)
+    PROMPT = PROMPT.replace("- No words: waterproof, paani, barish, rain, phool (water angle is resting). No brand name in speech except VAJRA.",
+                            "- Water/rain is allowed (the sheet does not swell in water). No brand name in speech except VAJRA.")
 
 
 def load(p, d):
@@ -124,17 +146,21 @@ def plan():
     p3 = random.choice(answers); p2 = random.choice([k for k in ANSWER if k != p3])
     photos = ["ply-pile", p2, p3]
     angle = random.choice(angles[:3])
+    pain = None
+    if CHALLENGE:   # least recently used pain scene first
+        last = {b.get("pain"): b.get("created", "") for b in jb["batches"].values() if b.get("pain")}
+        pain = min(PAIN, key=lambda s: last.get(s, ""))
     extra = ""
     for _ in range(3):
         try:
-            r = llm(PROMPT.format(angle=angle, p1=PROBLEM["ply-pile"], p2=ANSWER[p2], p3=ANSWER[p3]) + extra) or {}
+            r = llm(PROMPT.format(angle=angle, p1=pain or PROBLEM["ply-pile"], p2=ANSWER[p2], p3=ANSWER[p3]) + extra) or {}
         except Exception as e:
             print("planner model failed:", str(e)[:120]); r = {}
         clips = [c for c in r.get("clips", []) if c.get("action") and c.get("line")][:3]
         txt = json.dumps(r, ensure_ascii=False)
         bad = problems(txt)
         if len(clips) == 3 and not bad and r.get("hook"):
-            return {"title": r.get("title", angle)[:70], "hook": r["hook"][:90], "angle": angle, "photos": photos, "clips": clips}
+            return {"title": r.get("title", angle)[:70], "hook": r["hook"][:90], "angle": angle, "photos": photos, "clips": clips, "pain": pain}
         extra = f"\n\nYour last answer broke the rules ({', '.join(bad) or 'need exactly 3 clips + hook'}). Rewrite."
     return None
 
@@ -178,12 +204,17 @@ def main():
     jobs = [{"id": f"{bid}-{i + 1}", "batch": bid, "kind": "video", "size": "9:16", "start_image": REF_PATH[p["photos"][i]],
              "prompt": muse_prompt(descs[i], c["action"], c["line"]), "line": c["line"], "status": "todo", "tries": 0,
              "out": f"assets/clips/gen/{bid}-{i + 1}.mp4"} for i, c in enumerate(p["clips"])]
+    if p.get("pain"):   # clip 1 starts from a new Muse photo of the pain scene (image job first, like the episodes)
+        jobs[0]["start_image"] = f"@{bid}-0"
+        jobs[0]["prompt"] = muse_prompt(p["pain"], p["clips"][0]["action"], p["clips"][0]["line"])
+        jobs.insert(0, {"id": f"{bid}-0", "batch": bid, "kind": "image", "size": "9:16", "prompt": pain_image_prompt(p["pain"]),
+                        "status": "todo", "tries": 0})
     if "--show" in sys.argv:
         sys.stdout.reconfigure(encoding="utf-8"); print(json.dumps({"batch": p, "jobs": jobs}, ensure_ascii=False, indent=1)); return
     jb = load(JOBS, {"jobs": [], "batches": {}})
     jb["jobs"] += jobs
     jb["batches"][bid] = {"kind": "reel", "status": "waiting", "created": now.isoformat(timespec="minutes"), "title": p["title"], "hook": p["hook"],
-                          "angle": p["angle"], "photos": p["photos"], "lines": [c["line"] for c in p["clips"]]}
+                          "angle": p["angle"], "photos": p["photos"], "lines": [c["line"] for c in p["clips"]], **({"pain": p["pain"]} if p.get("pain") else {})}
     json.dump(jb, open(JOBS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("PLANNED", bid, "|", p["hook"])
 
