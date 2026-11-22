@@ -23,5 +23,15 @@
   "status": "built",
   "reel": "reel-gen-1122-2045",
   "gate": "ok"
+ },
+ "gen-1122-2056": {
+  "status": "built",
+  "reel": "reel-gen-1122-2056",
+  "gate": "ok"
+ },
+ "gen-1122-2107": {
+  "status": "built",
+  "reel": "reel-gen-1122-2107",
+  "gate": "Readable brand text 'VAJRA' is printed on the grey sheets, which is listed as a failure condition."
  }
 }
