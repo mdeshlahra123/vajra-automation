@@ -77,6 +77,9 @@ if CHALLENGE:
                             "- Water/rain is allowed (the sheet does not swell in water). No brand name in speech except VAJRA.")
 
 
+TIRED = re.compile(r"(?i)\b(kharch|bhaa?ri|uthat|uthan|kamar|peeth|baar baar|har baar|nayi ply|naya ply)")
+
+
 def load(p, d):
     try:
         return json.load(open(p, encoding="utf-8"))
@@ -174,6 +177,10 @@ def plan():
         clips = [c for c in r.get("clips", []) if c.get("action") and c.get("line")][:3]
         txt = json.dumps(r, ensure_ascii=False)
         bad = problems(txt)
+        # 23 Nov: outside the pain format the opening may not repeat the tired ply-cost / heavy-ply angle
+        first = " ".join([str(r.get("hook", ""))] + [c.get("line", "") for c in clips[:1]])
+        if not fm.get("pain") and TIRED.search(first):
+            bad.append(f"opening repeats the tired angle '{TIRED.search(first).group(0)}', open on the format instead")
         if len(clips) == 3 and not bad and r.get("hook"):
             return {"title": r.get("title", angle)[:70], "hook": r["hook"][:90], "angle": angle, "photos": photos, "clips": clips, "pain": pain,
                     "format": fm["key"]}
