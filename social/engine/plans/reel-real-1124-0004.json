@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Ply cost pain to VAJRA solution",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Har slab par naya ply ka kharcha kyu badhata hai?",
+      "text1": "Har slab par",
+      "text2": "naya ply?",
+      "_len": 4.0,
+      "_promised": "AI clip tg-1104-0827-1.mp4 0.0-4.0s: Har slab par naya ply ka kharcha kyu badhata hai?"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 7.0,
+      "vo": "Ek haath se VAJRA sheet uthao, kaam aasan ho jata hai.",
+      "text1": "",
+      "text2": "",
+      "_len": 7.0,
+      "_promised": "AI clip tg-1115-1708-1.mp4 0.0-7.0s: Ek haath se VAJRA sheet uthao, kaam aasan ho jata hai."
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Sheet ko dhoye, reuse karo, cost bachaao, smooth finish milti hai.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.98,
+      "_promised": "AI clip tg-1114-0839-1.mp4 0.0-4.0s: Sheet ko dhoye, reuse karo, cost bachaao, smooth finish milti hai."
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Har slab par naya ply ka kharcha? VAJRA PP shuttering sheet se ek haath mein lift, reuse aur smooth finish.\nComment mein PP likhiye, follow kijiye, rate aapke DM mein. Follow kijiye @vajraformwork 83050 70160 #PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review_line": "⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash ",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash "
+  ],
+  "seconds": 19.8,
+  "note": "recipe: full AI clips. items: FLOW AI clip (owner, 4 Nov); AI: contractors discussing grey VAJRA sheets and brown ply at a construction site; AI: contractor and labour carrying grey VAJRA sheet on construction site",
+  "who": "library",
+  "files": [
+    "assets/clips/tg-1104-0827-1.mp4",
+    "assets/clips/tg-1115-1708-1.mp4",
+    "assets/clips/tg-1114-0839-1.mp4"
+  ]
+}

@@ -1100,6 +1100,17 @@
       "ai": true,
       "skit": true,
       "publish": "done"
+    },
+    {
+      "id": "reel-real-1124-0004",
+      "title": "AI reel from library: Ply cost pain to VAJRA solution (20s)\n⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash ",
+      "file": "social/media/reel-real-1124-0004.mp4",
+      "caption": "captions/reel-real-1124-0004.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "sent",
+      "msg_id": 1285,
+      "sent_at": "2026-11-24 00:13"
     }
   ]
 }
