@@ -673,11 +673,13 @@
     {
       "id": "reel-real-1122-1901",
       "caption": "captions/reel-real-1122-1901.txt",
-      "posted": "",
+      "posted": "2026-11-23",
       "video": "https://vajraformwork.vercel.app/social/reel-real-1122-1901.mp4",
       "ai": true,
       "evening": true,
-      "cover": "https://vajraformwork.vercel.app/social/reel-real-1122-1901-cover.jpg"
+      "cover": "https://vajraformwork.vercel.app/social/reel-real-1122-1901-cover.jpg",
+      "slot": "extra",
+      "yt": "TPWVmvuaOJw"
     },
     {
       "id": "reel-studio-s1",
