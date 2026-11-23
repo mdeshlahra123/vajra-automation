@@ -6,5 +6,9 @@
  "vajra-1122-1920": {
   "status": "queued",
   "id": "reel-studio-1122-1920"
+ },
+ "vajra-1123-2027": {
+  "status": "refused",
+  "why": "23 Nov: opening repeats the tired ply-cost / heavy-ply angle (made before the tired_hook rule); a new reel replaces it"
  }
 }
