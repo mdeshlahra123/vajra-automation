@@ -311,6 +311,14 @@
   - Checked today's posts: morning reach 552, evening reach 942. Steady organic engagement on ply-problem and cutting hooks.
   - Queue healthy with 10 pending reels (8 evening, 2 morning). No retagging or ad changes needed. Stayed silent on Telegram per autonomy rules.
 
+- 23 Nov 2026 (Monday Weekly Report & Daily Run):
+  - Followers reached 1,100 (+58 this week). Total post reach ~6.2k.
+  - Best reel: "Dhalai ke baad aasan wash..." (1,441 reach, 4 saves, 2 shares).
+  - WhatsApp Ads: Active (L14-L17), ad balance ₹0.00 (top-up required). CPL ~₹4.5/chat vs ₹16 form.
+  - Lead Quality (64 lifetime): 81% contractors/builders, 48% needing 2,000+ sq ft.
+  - Queue healthy with 10 pending reels (>= 6, no new AI reel needed).
+  - Weekly report sent via Telegram with shoot request to Shobhit for column deshuttering/water wash real clips.
+
 
 
 
