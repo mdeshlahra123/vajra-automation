@@ -742,8 +742,7 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-gen-1122-2056.mp4",
       "ai": true,
-      "evening": true,
-      "cover": "https://vajraformwork.vercel.app/social/reel-gen-1122-2056-cover.jpg"
+      "evening": true
     },
     {
       "id": "reel-real-1123-0129",
@@ -751,16 +750,14 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-real-1123-0129.mp4",
       "ai": true,
-      "evening": true,
-      "cover": "https://vajraformwork.vercel.app/social/reel-real-1123-0129-cover.jpg"
+      "evening": true
     },
     {
       "id": "reel-gen-1122-2107",
       "caption": "captions/reel-gen-1122-2107.txt",
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-gen-1122-2107.mp4",
-      "ai": true,
-      "cover": "https://vajraformwork.vercel.app/social/reel-gen-1122-2107-cover.jpg"
+      "ai": true
     },
     {
       "id": "reel-gen-1123-1619",
@@ -768,8 +765,7 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-gen-1123-1619.mp4",
       "ai": true,
-      "evening": true,
-      "cover": "https://vajraformwork.vercel.app/social/reel-gen-1123-1619-cover.jpg"
+      "evening": true
     },
     {
       "id": "reel-gen-1123-1631",
@@ -777,8 +773,7 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-gen-1123-1631.mp4",
       "ai": true,
-      "evening": true,
-      "cover": "https://vajraformwork.vercel.app/social/reel-gen-1123-1631-cover.jpg"
+      "evening": true
     },
     {
       "id": "reel-gen-1123-1647",
@@ -786,8 +781,7 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-gen-1123-1647.mp4",
       "ai": true,
-      "evening": true,
-      "cover": "https://vajraformwork.vercel.app/social/reel-gen-1123-1647-cover.jpg"
+      "evening": true
     }
   ],
   "hold": [

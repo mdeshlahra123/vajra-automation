@@ -91,8 +91,10 @@ def hook_from(caption):
 
 
 def plain(video, caption, out):
-    """Branded cover without Gemini (used when Gemini is down): hook from the caption, frame at ~1/3."""
-    return make(video, hook_from(caption), out)
+    """Branded cover without Gemini (used when Gemini is down): hook from the caption, frame at ~1/3.
+    23 Nov: the band 0.30-0.92 took in the reel's own burned-in subtitles (they sit at about 55-72% of the height), so the
+    cover showed 'Ye baar baar ply badalna...' under the headline. The band above them is used (0.04-0.54)."""
+    return make(video, hook_from(caption), out, y0=0.04, y1=0.54)
 
 
 def text_card(hook, out, sub="VAJRA PP panel"):
