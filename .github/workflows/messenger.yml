@@ -5,7 +5,7 @@ on:
     - cron: '*/15 * * * *'
   workflow_dispatch: {}
 concurrency: { group: messenger, cancel-in-progress: false }
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 jobs:
   reply:
     runs-on: ubuntu-latest
@@ -19,7 +19,18 @@ jobs:
         continue-on-error: true
       - run: python3 social/comment_reply.py
         continue-on-error: true
+      # 23 Nov: the 12:30 extra reel never ran (GitHub dropped post.yml's own 07:00 UTC schedule). This job runs every
+      # ~10 min, so it is the clock: in each extra-slot window it starts post.yml (type extra) once a day.
+      - name: Extra reel slots for the FB challenge (12:30 + 16:00 IST)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          h=$(TZ=Asia/Kolkata date +%H%M); d=$(TZ=Asia/Kolkata date +%F); slot=""
+          if [ "$h" -ge 1230 ] && [ "$h" -lt 1430 ]; then slot=a; fi
+          if [ "$h" -ge 1600 ] && [ "$h" -lt 1800 ]; then slot=b; fi
+          if [ -n "$slot" ] && ! grep -qx "$d-$slot" social/extra-slots.txt 2>/dev/null && [ "$d" \< "2026-12-09" ]; then
+            gh workflow run post.yml -f type=extra -f dryrun=false && echo "$d-$slot" >> social/extra-slots.txt && echo "started extra slot $slot"
+          fi
       - run: |
           git config user.name vajra-bot; git config user.email vajra-bot@users.noreply.github.com
-          git add social/messenger-state.json social/comment-state.json social/leads-state.json; git diff --cached --quiet && exit 0
+          git add social/messenger-state.json social/comment-state.json social/leads-state.json social/extra-slots.txt 2>/dev/null; git diff --cached --quiet && exit 0
           git commit -qm "bot: messenger"; for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 4; done; exit 1

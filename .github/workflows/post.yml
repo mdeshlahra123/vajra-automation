@@ -1,10 +1,7 @@
 name: post
 on:
-  # 22 Nov (FB 1M-views challenge): two EXTRA reel slots on GitHub's schedule, 12:30 + 16:00 IST (type extra;
-  # daily-post.ps1 posts only 10-22 IST, max 4 posts a day, never the last reel). Late GitHub runs are harmless.
-  schedule:
-    - cron: '0 7 * * *'
-    - cron: '30 10 * * *'
+  # 23 Nov: the extra reel slots (12:30 + 16:00 IST, type extra) are started by messenger.yml, which runs every ~10 min;
+  # GitHub dropped this file's own 07:00 UTC schedule on the first day.
   # Started by cron-job.org at 09:30 (reel) and 19:30 (image) IST. GitHub's own schedule was removed: it ran hours late and crossed midnight.
   workflow_dispatch:
     inputs:
