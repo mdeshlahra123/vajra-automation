@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Ply cost pain to PP solution",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Har slab par ply ka kharcha kyu badhana?",
+      "text1": "Ply ka kharcha?",
+      "text2": "Ek haath se?",
+      "_len": 4.0,
+      "_promised": "AI clip ai-carry-heavy-ply.mp4 0.0-4.0s: Har slab par ply ka kharcha kyu badhana?"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Ek aadmi se ply uthana mushkil, kaam ruk jata.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "AI clip tg-1104-0827-2.mp4 0.0-4.0s: Ek aadmi se ply uthana mushkil, kaam ruk jata."
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "VAJRA PP sheet ek haath se uthao, asaan.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.3,
+      "_promised": "real site clip tg-1123-0143-1.mp4 0.0-4.0s: VAJRA PP sheet ek haath se uthao, asaan."
+    },
+    {
+      "clip": 3,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Smooth finish, koi naya ply nahi, cost bacha.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.140000000000001,
+      "_promised": "real site clip tg-1107-0838-3.mp4 0.0-4.0s: Smooth finish, koi naya ply nahi, cost bacha."
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Har slab par ply ka kharcha kyu badhana? VAJRA PP shuttering sheet se ek haath mein asaan lift, smooth finish aur cost bacha. Comment mein PP likhiye, follow kijiye, rate aapke DM mein. Follow kijiye @vajraformwork 83050 70160 #PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review_line": "⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash ",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_reque",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash "
+  ],
+  "seconds": 20.9,
+  "note": "recipe: AI clips then real clips. items: AI/Flow: two labourers struggle to carry a heavy brown plywood board (has audio); FLOW AI clip (owner, 4 Nov); REAL: labour installing wooden framing on grey VAJRA sheet for shuttering; REAL: damaged brown ply showing delamination and rot at a construction site",
+  "who": "library",
+  "files": [
+    "assets/clips/ai-carry-heavy-ply.mp4",
+    "assets/clips/tg-1104-0827-2.mp4",
+    "assets/clips/tg-1123-0143-1.mp4",
+    "assets/clips/tg-1107-0838-3.mp4"
+  ]
+}

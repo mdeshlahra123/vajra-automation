@@ -1114,6 +1114,17 @@
       "by": "MrBeast",
       "at": "2026-11-24 00:26",
       "publish": "todo"
+    },
+    {
+      "id": "reel-real-1124-0423",
+      "title": "AI + real reel from library: Ply cost pain to PP solution (21s)\n⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash ",
+      "file": "social/media/reel-real-1124-0423.mp4",
+      "caption": "captions/reel-real-1124-0423.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "sent",
+      "msg_id": 1286,
+      "sent_at": "2026-11-24 04:34"
     }
   ]
 }
