@@ -92,8 +92,16 @@ def add_to_queue(it):
     else:
         entry["video" if it.get("video") else "image"] = it.get("video") or it.get("image")
     posts = q["posts"]
+    if it.get("format"):
+        entry["format"] = it["format"]
     if it.get("real"):
         entry["real"] = True
+    if it.get("format") and it.get("position") != "next":
+        # 23 Nov (owner: "create new and replace them, push current to later"): the queue held 11 reels of one shape
+        # (ply pain -> VAJRA). A reel made with the format rotation goes before every pending reel made without one
+        old = next((n for n, p in enumerate(posts) if not p.get("posted") and p.get("video") and not p.get("format")), None)
+        if old is not None:
+            posts.insert(old, entry); q["posts"] = posts; save(QUEUE, q); return
     if it.get("position") == "alternate":
         # real-footage reels alternate with the other reels: after the last pending real reel, skip one other reel
         pend = [n for n, p in enumerate(posts) if not p.get("posted") and p.get("video")]

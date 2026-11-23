@@ -52,7 +52,11 @@ if _sh.which("ffmpeg") and os.environ.get("GEMINI_API_KEY"):  # Gemini picks the
             continue
         f = os.path.join(sdir, os.path.basename(p["video"]))
         if not os.path.exists(f):
-            continue
+            # 23 Nov (owner: "we have a thumbnail design, follow that for vajra"): every queued reel gets its brand cover
+            # now, not only on its posting day (the dashboard schedule showed bare frames); the video is in social/media
+            f = os.path.join(BASE, "media", os.path.basename(p["video"]))
+            if not os.path.exists(f):
+                continue
         try:
             name = os.path.basename(f).replace(".mp4", "-cover.jpg")
             note = cover.smart(f, open(os.path.join(BASE, p["caption"]), encoding="utf-8").read(), os.path.join(sdir, name))
@@ -72,6 +76,8 @@ if _sh.which("ffmpeg"):
         dst = os.path.join(sdir, name)
         if not p.get("cover"):   # no cover (Gemini down) -> brand-style cover with the caption's hook, raw frame only as last resort
             vf = os.path.join(sdir, os.path.basename(p["video"]))
+            if not os.path.exists(vf):
+                vf = os.path.join(BASE, "media", os.path.basename(p["video"]))
             if os.path.exists(vf):
                 try:
                     sys.path.insert(0, os.path.join(BASE, "engine")); import cover as _cv

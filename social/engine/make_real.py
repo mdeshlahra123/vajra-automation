@@ -330,7 +330,7 @@ def main():
     pend_path = A("social", "pending.json")
     pend = json.load(open(pend_path, encoding="utf-8")) if os.path.exists(pend_path) else {"items": []}
     kind = "AI reel" if all(clips[i][3] for i in used) else ("AI + real reel" if any_ai else "Real reel")
-    pend["items"].append({"id": rid, "title": f"{kind} from {a.who}: {p.get('title', '')} ({total:.0f}s){warn}\n{p.get('review_line', '')}",
+    pend["items"].append({**({"format": p["format"]} if p.get("format") else {}), "id": rid, "title": f"{kind} from {a.who}: {p.get('title', '')} ({total:.0f}s){warn}\n{p.get('review_line', '')}",
                           "file": f"social/media/{rid}.mp4", "caption": f"captions/{rid}.txt", "position": "alternate",
                           **({"ai": True} if any_ai else {"real": True}), "status": "draft"})
     json.dump(pend, open(pend_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

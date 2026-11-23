@@ -105,6 +105,8 @@ def main():
         it = next(i for i in pend["items"] if i["id"] == rid)
         label = "Shuttering Ki Duniya" if series else "Muse reel"
         it["title"] = (f"🎬 {label}: {b.get('title')} · ✅ auto-check" if ok else f"CHECK: {note} · {label}: {b.get('title')}")
+        if b.get("format"):
+            it["format"] = b["format"]
         json.dump(pend, open(PEND, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         done[bid] = {"status": "built", "reel": rid, "gate": "ok" if ok else note}
         json.dump(done, open(BUILT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

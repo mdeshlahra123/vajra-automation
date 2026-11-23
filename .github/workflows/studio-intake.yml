@@ -56,6 +56,12 @@ jobs:
               print(r.stdout[-400:], r.stderr[-400:])
               if r.returncode != 0:
                   built[d] = {"status": "refused", "why": (r.stdout + r.stderr)[-200:]}; continue
+              if meta.get("format"):   # 23 Nov: format-rotation reels go before older ones in the queue (tg.add_to_queue)
+                  pp = "social/pending.json"; pend = json.load(open(pp, encoding="utf-8"))
+                  for i in pend["items"]:
+                      if i["id"] == rid:
+                          i["format"] = meta["format"]
+                  json.dump(pend, open(pp, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
               import library_reel
               library_reel.queue_or_send(rid)
               built[d] = {"status": "queued", "id": rid}
