@@ -1,7 +1,6 @@
 {
- "n": 51,
+ "n": 52,
  "photos": [
-  "r-workers",
   "warehouse",
   "v4-point",
   "sheet-thin",
@@ -20,7 +19,8 @@
   "warehouse",
   "godown",
   "sheet-cut",
-  "in-20261026-082952"
+  "in-20261026-082952",
+  "in-20261027-201151"
  ],
  "lines": [
   "Aapki site pe har dhalai mein kitni ply kharab hoti hai?",
@@ -70,12 +70,13 @@
   },
   "faq": {
    "0": "2026-11-16",
-   "1": "2026-11-19"
+   "1": "2026-11-19",
+   "2": "2026-11-23"
   },
   "myth": {
    "0": "2026-11-16",
    "1": "2026-11-20"
   }
  },
- "last": "poll"
+ "last": "faq"
 }
