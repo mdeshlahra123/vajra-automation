@@ -381,3 +381,7 @@
 2026-11-23 09:39    IG OK https://www.instagram.com/reel/DgFE-dfE5dR/
 2026-11-23 09:39    FB OK video 1467298848870541
 2026-11-23 09:39    DONE. 9 posts left in queue.
+2026-11-23 10:42  POSTING reel-studio-s1
+2026-11-23 10:43    IG OK https://www.instagram.com/reel/DgFMQv2CuqV/
+2026-11-23 10:43    FB OK video 1497784935608163
+2026-11-23 10:43    DONE. 8 posts left in queue.
