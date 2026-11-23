@@ -1108,9 +1108,12 @@
       "caption": "captions/reel-real-1124-0004.txt",
       "position": "alternate",
       "ai": true,
-      "status": "sent",
+      "status": "approved",
       "msg_id": 1285,
-      "sent_at": "2026-11-24 00:13"
+      "sent_at": "2026-11-24 00:13",
+      "by": "MrBeast",
+      "at": "2026-11-24 00:26",
+      "publish": "todo"
     }
   ]
 }
