@@ -101,7 +101,9 @@ def muse_prompt(photo_desc, action, line):
 
 def need():
     q = load(QUEUE, {"posts": []}); jb = load(JOBS, {"jobs": [], "batches": {}})
-    pend = sum(1 for p in q["posts"] if p.get("video") and not p.get("posted"))
+    # 23 Nov (owner: "create new and replace them, push current to later"): only reels made with the format rotation count
+    # as stock; the older same-shape ones wait behind the new ones (tg.add_to_queue) and no longer block planning
+    pend = sum(1 for p in q["posts"] if p.get("video") and not p.get("posted") and p.get("format"))
     # 22 Nov: a finished batch keeps status 'waiting' (gen_build tracks 'built' in its own state), so count only batches
     # that still have unfinished clips; the old count blocked all planning since 16 Nov.
     open_b = {j["batch"] for j in jb["jobs"] if j.get("status") == "todo"}
