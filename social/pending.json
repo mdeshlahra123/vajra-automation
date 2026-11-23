@@ -1061,6 +1061,45 @@
       "status": "approved",
       "by": "auto",
       "publish": "todo"
+    },
+    {
+      "id": "reel-gen-1123-1619",
+      "file": "social/media/reel-gen-1123-1619.mp4",
+      "caption": "captions/reel-gen-1123-1619.txt",
+      "title": "🎬 Muse reel: VAJRA Monsoon Site Demo · ✅ auto-check",
+      "position": "end",
+      "status": "approved",
+      "by": "auto",
+      "at": "2026-11-23 19:14",
+      "ai": true,
+      "skit": true,
+      "publish": "todo"
+    },
+    {
+      "id": "reel-gen-1123-1631",
+      "file": "social/media/reel-gen-1123-1631.mp4",
+      "caption": "captions/reel-gen-1123-1631.txt",
+      "title": "🎬 Muse reel: Money Angle: Repeat Ply Cost vs VAJRA · ✅ auto-check",
+      "position": "end",
+      "status": "approved",
+      "by": "auto",
+      "at": "2026-11-23 19:15",
+      "ai": true,
+      "skit": true,
+      "publish": "todo"
+    },
+    {
+      "id": "reel-gen-1123-1647",
+      "file": "social/media/reel-gen-1123-1647.mp4",
+      "caption": "captions/reel-gen-1123-1647.txt",
+      "title": "🎬 Muse reel: VAJRA Cost Saver Monsoon · ✅ auto-check",
+      "position": "end",
+      "status": "approved",
+      "by": "auto",
+      "at": "2026-11-23 19:16",
+      "ai": true,
+      "skit": true,
+      "publish": "todo"
     }
   ]
 }
