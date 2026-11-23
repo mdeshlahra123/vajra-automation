@@ -110,6 +110,11 @@ def main():
         json.dump(done, open(BUILT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         import library_reel
         library_reel.queue_or_send(rid)
+        try:
+            import formats
+            formats.log_format(rid, b.get("format") or ("series" if series else "pain-answer"))
+        except Exception as e:
+            print("format log failed", e)
         built.append(rid)
     json.dump(done, open(BUILT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("BUILT", built)

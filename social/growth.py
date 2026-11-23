@@ -211,6 +211,17 @@ def main():
     plan = {"made": IST.strftime("%Y-%m-%d %H:%M"), "src": src, "next_angles": d.get("next_angles", [])[:3],
             "avoid_hooks": [h for h in (d.get("avoid_hooks") or [])][:12] or [r["hook"] for r in fb[:10]],
             "hook_ideas": [h for h in (d.get("hook_ideas") or []) if not re.search(r"(?i)saal|guarantee|\d|ply (bhi )?nahi (phool|sad|toot)", h) and max([sim(h, x) for x in [r["hook"] for r in fb[:15]]] or [0]) < 0.5][:6], "diagnosis": d.get("diagnosis", ""), "median_plays": median}
+    # 23 Nov: which reel FORMATS win (social/engine/formats.py), by plays vs the median, mature reels only. The planners
+    # break ties with it, so a winning format comes back sooner and a weak one later (never banned: tastes change)
+    try:
+        fl = load("formats-log.json", {})
+        by = {}
+        for r in fb:
+            if r.get("id") in fl and r.get("age_h", 0) >= 48 and median:
+                by.setdefault(fl[r["id"]], []).append(r["plays"] / median)
+        plan["format_scores"] = {k: round(sorted(v)[len(v) // 2], 2) for k, v in by.items()}
+    except Exception as e:
+        print("format scores failed", e)
     for r in fb[:10]:   # always include the real last 10 hooks
         if r["hook"] not in plan["avoid_hooks"]:
             plan["avoid_hooks"].append(r["hook"])

@@ -54,8 +54,9 @@ REF_PATH = {k: f"assets/gen-start/{k}.jpg" for k in list(PROBLEM) + list(ANSWER)
 
 PROMPT = """You write a 3-clip Instagram reel for VAJRA (plain light-grey hollow PP plastic shuttering sheets, Chhattisgarh, India).
 Each clip is one 10-second realistic phone video made by an AI video model that STARTS from a real photo (described below)
-and continues it. Story: clip 1 = the problem with old brown plywood (hook in the first 2 seconds), clip 2 = the turn,
-clip 3 = the VAJRA answer. Angle for today: {angle}
+and continues it. FORMAT of this reel: {fname}. {structure}
+The hook (first 2 seconds + caption first line): {hookstyle}. Angle for today: {angle}
+The hook must NOT resemble these recent ones: {avoid}
 Start photos: clip 1: {p1}. clip 2: {p2}. clip 3: {p3}.
 For every clip write:
 - "action": what happens, continuing naturally from that photo (1-2 sentences; Indian workers/contractor; real site feel).
@@ -141,29 +142,39 @@ def llm(prompt):
 
 
 def plan():
+    import formats
     g = load(os.path.join(ROOT, "social", "growth-plan.json"), {})
     angles = [a for a in g.get("next_angles", []) if not BANNED.search(a)] or ["one man can lift a VAJRA sheet", "smooth concrete finish", "easy cutting"]
     jb = load(JOBS, {"jobs": [], "batches": {}})
     recent = [b.get("photos", [None, None, None])[2] for b in list(jb["batches"].values())[-6:]]
     answers = [k for k in ANSWER if k not in recent] or list(ANSWER)
     p3 = random.choice(answers); p2 = random.choice([k for k in ANSWER if k != p3])
-    photos = ["ply-pile", p2, p3]
+    # 23 Nov (owner: "stop adding so many same type of reels"): a different FORMAT every reel (formats.py), least recently
+    # used first; only pain formats open on brown plywood
+    hist = [b.get("format", "pain-answer") for b in sorted(jb["batches"].values(), key=lambda b: b.get("created", "")) if b.get("kind", "reel") == "reel"]
+    fm = formats.pick(hist, g.get("format_scores"))
+    painful = fm.get("pain") or fm["key"] == "tough-site"
+    p1 = "ply-pile" if painful else random.choice([k for k in ANSWER if k not in (p2, p3)])
+    photos = [p1, p2, p3]
     angle = random.choice(angles[:3])
+    avoid = " | ".join((g.get("avoid_hooks") or [])[:10]) or "none"
     pain = None
-    if CHALLENGE:   # least recently used pain scene first
+    if CHALLENGE and painful:   # least recently used pain scene first
         last = {b.get("pain"): b.get("created", "") for b in jb["batches"].values() if b.get("pain")}
         pain = min(PAIN, key=lambda s: last.get(s, ""))
     extra = ""
     for _ in range(3):
         try:
-            r = llm(PROMPT.format(angle=angle, p1=pain or PROBLEM["ply-pile"], p2=ANSWER[p2], p3=ANSWER[p3]) + extra) or {}
+            r = llm(PROMPT.format(angle=angle, p1=pain or PROBLEM.get(p1) or ANSWER[p1], p2=ANSWER[p2], p3=ANSWER[p3],
+                                  fname=fm["name"], structure=fm["structure"], hookstyle=fm["hook"], avoid=avoid) + extra) or {}
         except Exception as e:
             print("planner model failed:", str(e)[:120]); r = {}
         clips = [c for c in r.get("clips", []) if c.get("action") and c.get("line")][:3]
         txt = json.dumps(r, ensure_ascii=False)
         bad = problems(txt)
         if len(clips) == 3 and not bad and r.get("hook"):
-            return {"title": r.get("title", angle)[:70], "hook": r["hook"][:90], "angle": angle, "photos": photos, "clips": clips, "pain": pain}
+            return {"title": r.get("title", angle)[:70], "hook": r["hook"][:90], "angle": angle, "photos": photos, "clips": clips, "pain": pain,
+                    "format": fm["key"]}
         extra = f"\n\nYour last answer broke the rules ({', '.join(bad) or 'need exactly 3 clips + hook'}). Rewrite."
     return None
 
@@ -217,7 +228,7 @@ def main():
     jb = load(JOBS, {"jobs": [], "batches": {}})
     jb["jobs"] += jobs
     jb["batches"][bid] = {"kind": "reel", "status": "waiting", "created": now.isoformat(timespec="minutes"), "title": p["title"], "hook": p["hook"],
-                          "angle": p["angle"], "photos": p["photos"], "lines": [c["line"] for c in p["clips"]], **({"pain": p["pain"]} if p.get("pain") else {})}
+                          "angle": p["angle"], "format": p["format"], "photos": p["photos"], "lines": [c["line"] for c in p["clips"]], **({"pain": p["pain"]} if p.get("pain") else {})}
     json.dump(jb, open(JOBS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("PLANNED", bid, "|", p["hook"])
 

@@ -87,10 +87,27 @@ def plan(clips, note, who, order=""):
     src = (f"a mix of items: REAL footage/photos ({who}) and/or AI-generated items (Google Flow / Gemini). Each item is marked AI or REAL. "
            "AI items may show anything, including the grey VAJRA sheet in use or a demo; the reel gets Instagram's AI label. "
            "Do not call people in AI items real customers.")
-    order = order or "Use the best items in the order that tells the strongest story (pain first, then the VAJRA answer)."
+    fm = None
+    if not order:
+        # 23 Nov (owner: "stop adding so many same type of reels"): every real reel was "pain first, then VAJRA". A format is
+        # rotated now (formats.py): least recently used among the plans, never one of the last 4
+        import glob, formats
+        hist = []
+        for f in sorted(glob.glob(A("social", "engine", "plans", "*.json")), key=os.path.getmtime):
+            try:
+                hist.append(json.load(open(f, encoding="utf-8")).get("format") or "pain-answer")
+            except Exception:
+                pass
+        try:
+            sc = (json.load(open(A("social", "growth-plan.json"), encoding="utf-8")) or {}).get("format_scores")
+        except Exception:
+            sc = None
+        fm = formats.pick(hist, sc)
+        order = (f"FORMAT of this reel: {fm['name']}. Shape it like this as far as the items allow: {fm['structure']} "
+                 f"Hook style: {fm['hook']}. If the items cannot show this format at all, use the strongest story they can show.")
     try:   # growth loop (social/growth.py): today's angle + hooks that must not repeat
         g = json.load(open(A("social", "growth-plan.json"), encoding="utf-8"))
-        if g.get("next_angles"):
+        if g.get("next_angles") and not fm:
             order += f"\nANGLE for this reel (growth plan): {g['next_angles'][0]}. Build the hook and voice around it if the items allow."
         if g.get("hook_ideas"):
             order += "\nFresh hook ideas you may use or adapt: " + " | ".join(g["hook_ideas"][:5])
@@ -98,6 +115,7 @@ def plan(clips, note, who, order=""):
             order += "\nThe hook (segment 1 voice + caption first line) must NOT resemble these recent hooks: " + " | ".join(g["avoid_hooks"][:12])
     except Exception:
         pass
+    plan.last_format = fm["key"] if fm else None
     prompt = f"""You edit an Instagram Reel for VAJRA from {src}. Brand rules (follow strictly):
 {rules}
 
@@ -110,7 +128,7 @@ Story order: {order}
 - Segment 1 is the hook: the most striking moment, with a voiceover line that makes a contractor stop scrolling.
   The hook names the real site pain or the proof that is ON SCREEN (ply peeling, one man lifting, cutter going through, concrete coming off smooth).
   BANNED openers: chai, jokes, greetings, 'site ka sabse pyara moment', festival/skyline poetry, anything not about shuttering.
-- The hook must make people COMMENT: a direct question or a bold opinion contractors will argue with (e.g. 'Ply ya PP, aap kya use karte ho?', 'Mistri bolta hai plastic nahi chalegi. Sach?'). Frame 1 = action, hook spoken in the first 2 seconds.
+- The hook follows the FORMAT's hook style and makes a contractor stop scrolling; when the format allows, a direct question or a bold opinion contractors will argue with (e.g. 'Ply ya PP, aap kya use karte ho?', 'Mistri bolta hai plastic nahi chalegi. Sach?'). Frame 1 = action, hook spoken in the first 2 seconds.
 - Past mistakes, never again: chai/joke openers, text that repeats the voice, a big PLY stamp over captions, lines about things not on screen, long end cards, reels with no real sheet shown.
 - Every voiceover line is about the shuttering shown. No filler lines. Speak like a thekedar, short and concrete.
 - Only segment 1 gets on-screen text1/text2 (the hook headline, max 4 words each). For every other segment return empty text1 and text2: the spoken words already appear as captions, never show the same idea twice.
@@ -295,6 +313,13 @@ def main():
         p["review_line"] = f"⚠️ Reviewer nahi chala: {str(e)[:120]}"
     log.append("review: " + p["review_line"].replace("\n", " | "))
     os.makedirs(A("social", "engine", "plans"), exist_ok=True)
+    if getattr(plan, "last_format", None):
+        p["format"] = plan.last_format
+        try:
+            import formats
+            formats.log_format(rid, plan.last_format)
+        except Exception as e:
+            print("format log failed", e)
     p.update(build_log=log, seconds=round(total, 1), note=a.note, who=a.who,
              files=[f.strip() for f in a.files.split(",") if f.strip() and not f.strip().startswith("social/media/")])
     json.dump(p, open(A("social", "engine", "plans", f"{rid}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
