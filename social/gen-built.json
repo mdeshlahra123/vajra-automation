@@ -48,5 +48,20 @@
   "status": "built",
   "reel": "reel-gen-1123-1647",
   "gate": "ok"
+ },
+ "gen-1123-1704": {
+  "status": "failed-reported"
+ },
+ "gen-1124-0002": {
+  "status": "failed-reported"
+ },
+ "gen-1124-0015": {
+  "status": "failed-reported"
+ },
+ "gen-1124-0028": {
+  "status": "failed-reported"
+ },
+ "gen-1124-0034": {
+  "status": "failed-reported"
  }
 }
