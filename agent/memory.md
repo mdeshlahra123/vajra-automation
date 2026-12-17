@@ -16,3 +16,4 @@
   - Sent daily report and request to Shobhit for real column deshuttering/water wash video clips via Telegram.
 - **15 Dec 2026 (daily run):** Followers reached 1,381. Top recent reel: Godown safar (1,388 reach). Queue healthy with 10 pending reels. Ad balance ₹0.00 INR. Requested real site clips from Shobhit via Telegram.
 - **16 Dec 2026 (daily run):** Followers reached 1,396. Top yesterday reel: Ply comparison hook (920 reach). Queue healthy with 8 pending reels. Ad balance ₹0.00 INR (top-up needed). Requested real column/wash clips from Shobhit.
+- **17 Dec 2026 (daily run):** Followers reached 1,408. Top yesterday reel: Beam shuttering hook with 1.66k reach and 9 shares. Queue healthy with 6 pending reels. Ad balance ₹0.00 INR (top-up needed). Requested real column/wash clips from Shobhit.
