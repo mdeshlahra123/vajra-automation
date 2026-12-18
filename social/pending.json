@@ -1125,6 +1125,17 @@
       "status": "sent",
       "msg_id": 1286,
       "sent_at": "2026-11-24 04:34"
+    },
+    {
+      "id": "reel-real-1218-0704",
+      "title": "AI + real reel from library: Stop plywood loss with VAJRA (15s)\n✅ Reviewer: script aur video match karte hain.",
+      "file": "social/media/reel-real-1218-0704.mp4",
+      "caption": "captions/reel-real-1218-0704.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }

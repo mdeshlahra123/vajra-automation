@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Stop plywood loss with VAJRA",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 3.2,
+      "vo": "Har site par tooti ply ka nuksan kab tak sahoge?",
+      "text1": "Ply ka nuksan",
+      "text2": "kab tak sahoge?",
+      "_len": 3.34,
+      "_promised": "real site clip tg-1108-0837-2.mp4 0.0-3.2s: Har site par tooti ply ka nuksan kab tak sahoge?"
+    },
+    {
+      "clip": 1,
+      "start": 3.5,
+      "end": 7.3,
+      "vo": "VAJRA PP sheet se mile smooth finish aur har dhalai par bachat.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.55,
+      "_promised": "real site clip tg-1108-0837-3.mp4 3.5-7.3s: VAJRA PP sheet se mile smooth finish aur har dhalai par bachat."
+    },
+    {
+      "clip": 3,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Apne thekedar ko bhejo taaki site par na ho nuksan.",
+      "text1": "",
+      "text2": "",
+      "_len": 3.5,
+      "_promised": "AI clip tg-1104-0827-4.mp4 0.0-3.5s: Apne thekedar ko bhejo taaki site par na ho nuksan."
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Har dhalai par tooti ply ka nuksan band kijiye! VAJRA PP shuttering sheet se har project par bachat badhaiye.\n\nSmooth concrete finish payein aur har dhalai ka kharcha ply se kam karein. Sahi handling ke saath ply se 2-3 guna zyada chalti hai. Raipur, Durg, Bhilai aur Pan-India dispatch uplabdh.\n\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork\nCall / WhatsApp: 83050 70160\n\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": true,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "Close-up of damaged, wet brown wooden plywood layers with on-screen text 'Ply ka nuksan kab tak sahoge?'.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Couple admiring and pointing up at a smooth finished concrete ceiling slab.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "A contractor wearing a white hardhat looking stressed with head in hands over site documents.",
+        "problem": ""
+      }
+    ],
+    "issues": []
+  },
+  "review_line": "✅ Reviewer: script aur video match karte hain.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ✅ Reviewer: script aur video match karte hain."
+  ],
+  "seconds": 14.9,
+  "note": "recipe: real clips then AI clips. items: REAL: damaged wet brown plywood sheets showing internal rotting and splintering; REAL: contractor couple inspecting a smooth exposed concrete ceiling cast using grey VAJRA shuttering sheets; AI: animated cartoon characters at a construction site including a VAJRA shuttering sheet; FLOW AI clip (owne",
+  "who": "library",
+  "files": [
+    "assets/clips/tg-1108-0837-2.mp4",
+    "assets/clips/tg-1108-0837-3.mp4",
+    "assets/clips/tg-1114-2224-1.mp4",
+    "assets/clips/tg-1104-0827-4.mp4"
+  ]
+}
