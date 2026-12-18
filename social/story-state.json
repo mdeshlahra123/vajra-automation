@@ -1,7 +1,6 @@
 {
- "n": 62,
+ "n": 63,
  "photos": [
-  "sheet-thin",
   "v5-cage",
   "beam-box",
   "sheet-cut",
@@ -20,7 +19,8 @@
   "in-20261026-082952",
   "in-20261027-201151",
   "beam-box",
-  "finish-column"
+  "finish-column",
+  "in-20261030-200852"
  ],
  "lines": [
   "Aapki site pe har dhalai mein kitni ply kharab hoti hai?",
@@ -63,7 +63,8 @@
    "0": "2026-11-13",
    "1": "2026-11-17",
    "2": "2026-11-20",
-   "3": "2026-11-23"
+   "3": "2026-11-23",
+   "4": "2026-12-18"
   },
   "poll": {
    "0": "2026-11-15",
@@ -84,5 +85,5 @@
    "3": "2026-12-17"
   }
  },
- "last": "teaser"
+ "last": "tip"
 }
