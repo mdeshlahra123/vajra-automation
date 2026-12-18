@@ -755,11 +755,12 @@
     {
       "id": "reel-gen-1122-2056",
       "caption": "captions/reel-gen-1122-2056.txt",
-      "posted": "",
+      "posted": "2026-12-18",
       "video": "https://vajraformwork.vercel.app/social/reel-gen-1122-2056.mp4",
       "ai": true,
       "evening": true,
-      "cover": "https://vajraformwork.vercel.app/social/reel-gen-1122-2056-cover.jpg"
+      "cover": "https://vajraformwork.vercel.app/social/reel-gen-1122-2056-cover.jpg",
+      "yt": "K_HvaN-7x1A"
     },
     {
       "id": "reel-real-1218-0704",
@@ -767,7 +768,8 @@
       "posted": "",
       "video": "https://vajraformwork.vercel.app/social/reel-real-1218-0704.mp4",
       "ai": true,
-      "evening": true
+      "evening": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-real-1218-0704-cover.jpg"
     },
     {
       "id": "reel-real-1124-0004",
