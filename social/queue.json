@@ -804,11 +804,13 @@
     {
       "id": "reel-real-1219-0703",
       "caption": "captions/reel-real-1219-0703.txt",
-      "posted": "",
+      "posted": "2026-12-19",
       "video": "https://vajraformwork.vercel.app/social/reel-real-1219-0703.mp4",
       "real": true,
       "evening": true,
-      "cover": "https://vajraformwork.vercel.app/social/reel-real-1219-0703-cover.jpg"
+      "cover": "https://vajraformwork.vercel.app/social/reel-real-1219-0703-cover.jpg",
+      "slot": "evening",
+      "yt": "UES4VgHOGN8"
     },
     {
       "id": "reel-gen-1123-1631",
