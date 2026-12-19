@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Ply Ka Hisaab Band Karo",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Har baar naya ply khareed kar kab tak hisaab jodoge?",
+      "text1": "Har Baar Naya",
+      "text2": "Ply Kharcha?",
+      "_len": 3.5,
+      "_promised": "real site clip tg-1109-1109-1.mp4 0.0-3.5s: Har baar naya ply khareed kar kab tak hisaab jodoge?"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 3.0,
+      "vo": "Site par tooti ply se har baar thekedar ka nuksan hota hai.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "real site clip tg-1109-1109-2.mp4 0.0-3.0s: Site par tooti ply se har baar thekedar ka nuksan hota hai."
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Sahi handling ke saath VAJRA sheet do se teen guna zyada chalti hai.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.32,
+      "_promised": "REAL VAJRA photo: workers fixing VAJRA sheets around a column on site"
+    },
+    {
+      "clip": 3,
+      "start": 0.0,
+      "end": 3.0,
+      "vo": "Apne thekedar ko bhejo aur ply ka hisaab hamesha ke liye badlo.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.43,
+      "_promised": "REAL VAJRA photo: VAJRA sheet lying on the ground after being thrown from a roof, unbroken"
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Har project mein nayi ply ka hisaab jodna band kijiye aur profit badhaiye!\n\nVAJRA PP shuttering sheet se har dhalai ka kharcha ply se kam hota hai. Sahi handling ke saath yeh sheet ply se 2-3 guna zyada chalti hai.\n\nApne thekedar aur mistri bhaiyon ke saath share kijiye.\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\n\nFollow kijiye @vajraformwork\nCall / WhatsApp: 83050 70160\n\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": true,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "Two men on construction site reviewing an account ledger with stacked plywood behind them, matching clip tg-1109-1109-1.mp4.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Supervisor in hardhat talking frustratedly on phone beside broken wooden plywood on site, matching clip tg-1109-1109-2.mp4.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "Workers assembling grey VAJRA formwork panels around a column core on site.",
+        "problem": ""
+      },
+      {
+        "n": 4,
+        "match": true,
+        "seen": "Grey VAJRA sheet resting intact on the ground amidst a dust cloud after being dropped from above.",
+        "problem": ""
+      }
+    ],
+    "issues": []
+  },
+  "review_line": "✅ Reviewer: script aur video match karte hain.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ✅ Reviewer: script aur video match karte hain."
+  ],
+  "seconds": 20.7,
+  "note": "recipe: real clips + real photos. items: REAL: contractors checking records and blueprints outdoors at construction site; REAL: contractor in hard hat talking on phone at a construction site; r-workers.jpg; r-throw.jpg",
+  "who": "library",
+  "files": [
+    "assets/clips/tg-1109-1109-1.mp4",
+    "assets/clips/tg-1109-1109-2.mp4",
+    "assets/photos/r-workers.jpg",
+    "assets/photos/r-throw.jpg"
+  ]
+}
