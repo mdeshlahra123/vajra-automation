@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Stop Repeated Ply Cost with VAJRA",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Har nayi dhalai par ply ka kharcha ab band kijiye.",
+      "text1": "Har Dhalai Par",
+      "text2": "Ply Kharcha Band",
+      "_len": 4.0,
+      "_promised": "real site clip slab-soffit-point-2.mp4 0.0-4.0s: Har nayi dhalai par ply ka kharcha ab band kijiye."
+    },
+    {
+      "clip": 0,
+      "start": 4.0,
+      "end": 8.0,
+      "vo": "VAJRA sheet aasaani se nikalti hai aur finish milti hai smooth.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.42,
+      "_promised": "real site clip slab-soffit-point-2.mp4 4.0-8.0s: VAJRA sheet aasaani se nikalti hai aur finish milti hai smooth."
+    },
+    {
+      "clip": 2,
+      "start": 1.0,
+      "end": 5.0,
+      "vo": "Sahi handling ke saath kharcha bachayein, thekedar ko bhejo.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "real site clip tg-1115-0911-1.mp4 1.0-5.0s: Sahi handling ke saath kharcha bachayein, thekedar ko bhejo."
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Har nayi dhalai par ply ka kharcha band! VAJRA PP shuttering sheet se bachaayein apna site profit.\n\nSahi handling ke saath ply se 2-3 guna zyada chalti hai aur de-shuttering par smooth concrete finish deti hai. Har dhalai ka kharcha ply se kam!\n\nPan-India dispatch Raipur, Durg aur Bhilai se uplabdh.\n\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork\nCall / WhatsApp: 83050 70160\n\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": true,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "Demolding of a light-grey sheet from a concrete slab ceiling using a pole.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Continuation of the grey VAJRA sheet peeling smoothly off the concrete slab soffit.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "Water droplets on the surface of a grey sheet at an active construction site.",
+        "problem": ""
+      }
+    ],
+    "issues": []
+  },
+  "review_line": "✅ Reviewer: script aur video match karte hain.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"t",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ✅ Reviewer: script aur video match karte hain."
+  ],
+  "seconds": 16.2,
+  "note": "recipe: full real clips. items: REAL: red rod pointing at smooth slab ceiling, beam edges (Shobhit); REAL: finished slab underside, smooth grey concrete ceiling; REAL: grey VAJRA sheet with water drops on a construction site",
+  "who": "library",
+  "files": [
+    "assets/clips/slab-soffit-point-2.mp4",
+    "assets/clips/slab-soffit-smooth.mp4",
+    "assets/clips/tg-1115-0911-1.mp4"
+  ]
+}

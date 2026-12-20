@@ -1147,6 +1147,17 @@
       "status": "approved",
       "by": "auto",
       "publish": "done"
+    },
+    {
+      "id": "reel-real-1220-0704",
+      "title": "Real reel from library: Stop Repeated Ply Cost with VAJRA (16s)\n✅ Reviewer: script aur video match karte hain.",
+      "file": "social/media/reel-real-1220-0704.mp4",
+      "caption": "captions/reel-real-1220-0704.txt",
+      "position": "alternate",
+      "real": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }
