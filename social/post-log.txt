@@ -444,3 +444,9 @@
 2026-12-20 14:02    FB OK video 1184532340941003
 2026-12-20 14:02    DONE. 2 posts left in queue.
 2026-12-20 14:02    LOW QUEUE WARNING: add more posts soon.
+2026-12-21 04:08  POSTING reel-gen-1123-1647
+2026-12-21 04:08    TRIAL reel (non-followers first, auto-share if it performs)
+2026-12-21 04:09    IG OK https://www.instagram.com/reel/DhMlYsbC21p/
+2026-12-21 04:09    FB OK video 1500859148680595
+2026-12-21 04:09    DONE. 2 posts left in queue.
+2026-12-21 04:09    LOW QUEUE WARNING: add more posts soon.
