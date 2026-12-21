@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Stop Repeat Ply Expenses",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.5,
+      "end": 3.5,
+      "vo": "Nayi ply par baar baar kharcha kab tak sahoge?",
+      "text1": "Har Baar Nayi Ply?",
+      "text2": "Kharcha Band Karo",
+      "_len": 3.08,
+      "_promised": "AI clip ai-labour-tired.mp4 0.5-3.5s: Nayi ply par baar baar kharcha kab tak sahoge?"
+    },
+    {
+      "clip": 1,
+      "start": 1.0,
+      "end": 4.0,
+      "vo": "Ply jaldi kharab hoti hai aur thekedar ka munafa khati hai.",
+      "text1": "",
+      "text2": "",
+      "_len": 3.86,
+      "_promised": "AI clip ai-contractor-concern.mp4 1.0-4.0s: Ply jaldi kharab hoti hai aur thekedar ka munafa khati hai."
+    },
+    {
+      "clip": 2,
+      "start": 0.5,
+      "end": 4.5,
+      "vo": "VAJRA PP sheet dho kar turant aglee dhalai ke liye taiyar.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.1899999999999995,
+      "_promised": "real site clip tg-1114-0839-2.mp4 0.5-4.5s: VAJRA PP sheet dho kar turant aglee dhalai ke liye taiyar."
+    },
+    {
+      "clip": 3,
+      "start": 1.0,
+      "end": 4.5,
+      "vo": "Apne thekedar doston ko bhejo aur bachaao shuttering ka kharcha.",
+      "text1": "",
+      "text2": "",
+      "_len": 3.93,
+      "_promised": "real site clip tg-1114-0839-3.mp4 1.0-4.5s: Apne thekedar doston ko bhejo aur bachaao shuttering ka kharcha."
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Nayi ply khareedte khareedte thak gaye hain? VAJRA PP shuttering sheet se har dhalai ka kharcha kam kijiye.\n\nSahi handling ke saath ply se 2-3 guna zyada chalti hai.\n\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork\nCall / WhatsApp: 83050 70160\n\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": true,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "Tired construction labourer resting beside a stack of brown wooden plywood.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Concerned contractor wearing a white hardhat with plywood stacks in the background.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "Light-grey hollow PP sheet being washed down with water on site.",
+        "problem": ""
+      },
+      {
+        "n": 4,
+        "match": true,
+        "seen": "Overhead view of stacked grey hollow PP sheets alongside bamboo props and site tools.",
+        "problem": ""
+      }
+    ],
+    "issues": []
+  },
+  "review_line": "✅ Reviewer: script aur video match karte hain.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ✅ Reviewer: script aur video match karte hain."
+  ],
+  "seconds": 18.8,
+  "note": "recipe: AI clips then real clips. items: AI/Flow: tired labourer sitting by brown plywood, wiping sweat; AI/Flow: contractor in helmet walking past brown plywood stacks, concerned; REAL: Labour washing grey VAJRA sheet with water hose at construction site; REAL: grey VAJRA sheet with bamboo bundles and construction tools on dirt ground",
+  "who": "library",
+  "files": [
+    "assets/clips/ai-labour-tired.mp4",
+    "assets/clips/ai-contractor-concern.mp4",
+    "assets/clips/tg-1114-0839-2.mp4",
+    "assets/clips/tg-1114-0839-3.mp4"
+  ]
+}
