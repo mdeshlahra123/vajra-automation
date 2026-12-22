@@ -857,10 +857,12 @@
     {
       "id": "reel-real-1222-0706",
       "caption": "captions/reel-real-1222-0706.txt",
-      "posted": "",
+      "posted": "2026-12-22",
       "video": "https://vajraformwork.vercel.app/social/reel-real-1222-0706.mp4",
       "ai": true,
-      "evening": true
+      "evening": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-real-1222-0706-cover.jpg",
+      "yt": "gu-LaOJ_leA"
     }
   ],
   "hold": [
