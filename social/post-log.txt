@@ -467,3 +467,8 @@
 2026-12-22 04:04    FB OK video 40878270011817831
 2026-12-22 04:04    DONE. 1 posts left in queue.
 2026-12-22 04:04    LOW QUEUE WARNING: add more posts soon.
+2026-12-22 14:03  POSTING v-n4-cage
+2026-12-22 14:03    IG OK https://www.instagram.com/p/DhQOS0IEhsh/
+2026-12-22 14:03    FB OK post 1296793536861294_122127412029509427
+2026-12-22 14:03    DONE. 0 posts left in queue.
+2026-12-22 14:03    LOW QUEUE WARNING: add more posts soon.
