@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Slab Dhalai Repeat Cost",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Slab dhalai mein shuttering ka kharcha kab tak badhaoge?",
+      "text1": "Slab dhalai mein",
+      "text2": "Kharcha kab tak?",
+      "_len": 3.5,
+      "_promised": "real site clip tg-1112-0909-2.mp4 0.0-3.5s: Slab dhalai mein shuttering ka kharcha kab tak badhaoge?"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Slab ho ya column, baar baar naya formwork lagana nuksan hai.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.29,
+      "_promised": "real site clip tg-1112-0909-1.mp4 0.0-3.5s: Slab ho ya column, baar baar naya formwork lagana nuksan hai."
+    },
+    {
+      "clip": 3,
+      "start": 0.5,
+      "end": 4.5,
+      "vo": "Apne thekedar ko bhejo, tuti ply se site par bhari kharcha hota hai.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.61,
+      "_promised": "AI clip ai-ply-waste-pile.mp4 0.5-4.5s: Apne thekedar ko bhejo, tuti ply se site par bhari kharcha hota hai."
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Slab dhalai mein shuttering ka kharcha kab tak badhaoge? VAJRA PP shuttering sheet se har dhalai ka kharcha kam hota hai.\n\nSahi handling ke saath ye sheet ply se 2-3 guna zyada chalti hai aur concrete finish smooth deti hai. Pan-India dispatch Raipur se.\n\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork | Call / WhatsApp: 83050 70160\n\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": true,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "Real construction site showing slab rebar tied over shuttering with on-screen text 'Slab dhalai mein / Kharcha kab tak?'.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Real construction site showing a vertical steel reinforcement column cage on a rooftop slab.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "Pile of worn and damaged brown wooden plywood sheets in a brick room on a construction site.",
+        "problem": ""
+      }
+    ],
+    "issues": []
+  },
+  "review_line": "✅ Reviewer: script aur video match karte hain.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ✅ Reviewer: script aur video match karte hain."
+  ],
+  "seconds": 15.9,
+  "note": "recipe: real clips then AI clips. items: REAL: grey VAJRA sheet slab reinforcement with rebar mesh; REAL: column rebar cage on construction site; REAL: grey VAJRA sheet stacked on a muddy construction site during rain; AI/Flow: pile of broken brown plywood in a half-built brick house",
+  "who": "library",
+  "files": [
+    "assets/clips/tg-1112-0909-2.mp4",
+    "assets/clips/tg-1112-0909-1.mp4",
+    "assets/clips/tg-1106-1853-1.mp4",
+    "assets/clips/ai-ply-waste-pile.mp4"
+  ]
+}
