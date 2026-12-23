@@ -472,3 +472,9 @@
 2026-12-22 14:03    FB OK post 1296793536861294_122127412029509427
 2026-12-22 14:03    DONE. 0 posts left in queue.
 2026-12-22 14:03    LOW QUEUE WARNING: add more posts soon.
+2026-12-23 04:04  POSTING reel-real-1223-0704
+2026-12-23 04:04    TRIAL reel (non-followers first, auto-share if it performs)
+2026-12-23 04:05    IG OK https://www.instagram.com/reel/DhRunTVp_dA/
+2026-12-23 04:05    FB OK video 1914714866622292
+2026-12-23 04:05    DONE. 0 posts left in queue.
+2026-12-23 04:05    LOW QUEUE WARNING: add more posts soon.
