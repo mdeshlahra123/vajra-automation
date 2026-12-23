@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Shuttering bills aur hisaab solution",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Shuttering bills dekh kar site ka hisaab bigad gaya?",
+      "text1": "Shuttering Bill Se",
+      "text2": "Hisaab Bigad Gaya?",
+      "_len": 3.5,
+      "_promised": "real site clip tg-1110-0847-2.mp4 0.0-3.5s: Shuttering bills dekh kar site ka hisaab bigad gaya?"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 3.8,
+      "vo": "RCC slab par har dhalai ka kharcha ab kam kijiye.",
+      "text1": "",
+      "text2": "",
+      "_len": 3.8,
+      "_promised": "real site clip tg-1110-0847-3.mp4 0.0-3.8s: RCC slab par har dhalai ka kharcha ab kam kijiye."
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Nails pakadti VAJRA sheet dekho, thekedar ko bhej kar hisaab sudharo.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.3,
+      "_promised": "REAL VAJRA photo: person pointing at a VAJRA sheet"
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Site par shuttering bills se pareshan thekedar bhai ab hisaab sudhariye.\n\nVAJRA PP shuttering sheet se slab dhalai ka kharcha ply se kam padta hai. Nails pakad mazboot rehti hai aur sahi handling ke saath lambi chalti hai.\n\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork\nCall ya WhatsApp: 83050 70160\n\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": true,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "A man sitting at a desk outdoors surrounded by shuttering bills and damaged brown plywood, looking stressed with text 'Shuttering Bill Se Hisaab Bigad Gaya?'.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Construction workers working on an RCC slab structure at an active site.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "A person in a plaid shirt pointing directly at a plain light-grey VAJRA sheet showing nail holes.",
+        "problem": ""
+      }
+    ],
+    "issues": []
+  },
+  "review_line": "✅ Reviewer: script aur video match karte hain.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"t",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ✅ Reviewer: script aur video match karte hain."
+  ],
+  "seconds": 15.2,
+  "note": "recipe: real clips + real photos. items: REAL: contractor sitting at a table with bills and papers; REAL: labour working on a construction site slab; v4-point.jpg; ply-pile.jpg",
+  "who": "library",
+  "files": [
+    "assets/clips/tg-1110-0847-2.mp4",
+    "assets/clips/tg-1110-0847-3.mp4",
+    "assets/photos/v4-point.jpg",
+    "assets/photos/ply-pile.jpg"
+  ]
+}
