@@ -480,3 +480,9 @@
 2026-12-23 04:05    LOW QUEUE WARNING: add more posts soon.
 2026-12-23 14:01  QUEUE EMPTY (image) - nothing to post. Add more items to queue.json.
 2026-12-23 14:48  QUEUE EMPTY (image) - nothing to post. Add more items to queue.json.
+2026-12-24 04:06  POSTING reel-real-1224-0705
+2026-12-24 04:06    TRIAL reel (non-followers first, auto-share if it performs)
+2026-12-24 04:06    IG OK https://www.instagram.com/reel/DhUTjC_MBse/
+2026-12-24 04:07    FB OK video 1151377354350942
+2026-12-24 04:07    DONE. 0 posts left in queue.
+2026-12-24 04:07    LOW QUEUE WARNING: add more posts soon.
