@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "One-man lift proof",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Ek haath se VAJRA uthao, concrete finish smooth.",
+      "text1": "Ek haath se lift",
+      "text2": "Smooth concrete",
+      "_len": 4.0,
+      "_promised": "real site clip tg-1110-0847-1.mp4 0.0-4.0s: Ek haath se VAJRA uthao, concrete finish smooth."
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Sheet ko asani se beam box me lagao, cut bhi jaldi.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "real site clip beambox-pp-ground-1.mp4 0.0-4.0s: Sheet ko asani se beam box me lagao, cut bhi jaldi."
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Plywood bar bar badalta, site ka kharcha badhta.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "real site clip tg-1105-0922-1.mp4 0.0-4.0s: Plywood bar bar badalta, site ka kharcha badhta."
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Ek haath se VAJRA PP shuttering sheet uthao, concrete finish smooth. Ply ka kharcha band karo, site pe paisa bachaao.\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork\n83050 70160\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": true,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "Wet concrete mix sliding smoothly across a light-grey VAJRA hollow sheet surface with on-screen text overlays.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Beam box mould prepared with light-grey PP sheet lying on the construction floor.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "A tall stack of worn, brown wooden plywood sheets at an indoor construction site.",
+        "problem": ""
+      }
+    ],
+    "issues": []
+  },
+  "review_line": "✅ Reviewer: script aur video match karte hain.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ✅ Reviewer: script aur video match karte hain."
+  ],
+  "seconds": 15.7,
+  "note": "recipe: full real clips. items: REAL: grey VAJRA sheet being tested with concrete flowability; REAL: white PP sheets in red beam-box mould on ground; REAL: stack of used damaged brown plywood sheets at construction site",
+  "who": "library",
+  "files": [
+    "assets/clips/tg-1110-0847-1.mp4",
+    "assets/clips/beambox-pp-ground-1.mp4",
+    "assets/clips/tg-1105-0922-1.mp4"
+  ]
+}
