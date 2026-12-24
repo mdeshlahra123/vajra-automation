@@ -486,3 +486,4 @@
 2026-12-24 04:07    FB OK video 1151377354350942
 2026-12-24 04:07    DONE. 0 posts left in queue.
 2026-12-24 04:07    LOW QUEUE WARNING: add more posts soon.
+2026-12-24 14:05  QUEUE EMPTY (image) - nothing to post. Add more items to queue.json.
