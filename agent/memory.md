@@ -23,4 +23,4 @@
 - **21 Dec 2026 (weekly/daily run):** Followers reached 1,424 (+28 this week). Started 1 new AI reel (ply kharcha angle). Lead quality: 81% contractors/builders, 48% needing 2,000+ sq ft. Sent weekly Telegram report and shoot request to Shobhit.
 - **22 Dec 2026 (daily run):** Followers reached 1,427 (+3). Top yesterday reel: Bridge/beam reel (~995 reach, 10 shares). Started 1 new AI reel (ply kharcha angle). Ad balance ₹0.00 (top-up needed). Sent daily report and shoot request to Shobhit.
 - **23 Dec 2026 (daily run):** Followers 1,426. Started 1 new AI reel (ply kharcha hook). Ad balance ₹0.00 (top-up required). Requested real site/column clips from Shobhit.
-- **24 Dec 2026 (daily run):** Followers 1,424. Yesterday reel reach 195. Started 1 new AI reel on money angle. Ad balance ₹0.00 (top-up needed). Sent daily report and requested real column/wash clips from Shobhit via Telegram.
+- **26 Dec 2026 (daily run):** Followers 1,430. Yesterday top reel reach 425 (corner impact). Started 1 new AI reel on money angle ("Ply baar-baar khareedna band"). Ad balance ₹0.00 (top-up needed). Sent daily report and requested real column/wash clips from Shobhit.
