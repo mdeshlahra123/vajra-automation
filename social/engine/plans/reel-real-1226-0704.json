@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Ply cost pain to VAJRA lift",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Ply ka kharcha har slab pe, ek haath se VAJRA utha lo",
+      "text1": "Ply ka kharcha?",
+      "text2": "Ek haath mein VAJRA",
+      "_len": 4.0600000000000005,
+      "_promised": "AI clip ai-worker-worried.mp4 0.0-4.0s: Ply ka kharcha har slab pe, ek haath se VAJRA utha lo"
+    },
+    {
+      "clip": 0,
+      "start": 4.0,
+      "end": 7.9,
+      "vo": "Bhaari ply uthane se peeth toot ti hai, site pe tension",
+      "text1": "",
+      "text2": "",
+      "_len": 4.05,
+      "_promised": "AI clip ai-worker-worried.mp4 4.0-7.9s: Bhaari ply uthane se peeth toot ti hai, site pe tension"
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Ek haath se VAJRA uthao, ply se 2-3 guna zyada chalti",
+      "text1": "",
+      "text2": "",
+      "_len": 4.64,
+      "_promised": "real site clip beambox-pp-ground-3.mp4 0.0-4.0s: Ek haath se VAJRA uthao, ply se 2-3 guna zyada chalti"
+    },
+    {
+      "clip": 3,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Sheet ko asani se cut karo, reuse karo, cost bachao",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "real site clip pp-cutting-2.mp4 0.0-4.0s: Sheet ko asani se cut karo, reuse karo, cost bachao"
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Ply ka kharcha har slab pe? VAJRA PP shuttering sheet se ek haath mein lift, reuse aur smooth finish.\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork | 83050 70160\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": false,
+    "scenes": [
+      {
+        "n": 1,
+        "match": false,
+        "seen": "Starts with the AI worried worker clip, but cuts midway to real site footage of water being poured onto a stack of damaged wooden plywood.",
+        "problem": "Scene cuts to an unpromised real plywood clip instead of showing the full AI clip ai-worker-worried.mp4 (0.0-4.0s)."
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "AI clip of worried worker touching his forehead on a construction site.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "Real site clip showing a grey PP beam box on the ground next to scaffolding pipes.",
+        "problem": ""
+      },
+      {
+        "n": 4,
+        "match": true,
+        "seen": "Real site clip showing a worker using a circular cutter to cut a grey PP sheet.",
+        "problem": ""
+      }
+    ],
+    "issues": [
+      "Scene 1 does not play the promised AI clip ai-worker-worried.mp4 for the full duration, cutting midway to unapproved b-roll footage of plywood."
+    ]
+  },
+  "review_line": "⚠️ Reviewer: script se alag hai, dhyan se dekho.\nScene 1: Scene cuts to an unpromised real plywood clip instead of showing the full AI clip ai-worker-worried.mp4 (0.0-4.0s).\nScene 1 does not play the promised AI clip ai-worker-worried.mp4 for the full duration, cutting midway to unapproved b-roll footage of plywood.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ⚠️ Reviewer: script se alag hai, dhyan se dekho. | Scene 1: Scene cuts to an unpromised real plywood clip instead of showing the full AI clip ai-worker-worried.mp4 (0.0-4.0s). | Scene 1 does not play the promised AI clip ai-worker-worried.mp4 for the full duration, cutting midway to unapproved b-roll footage of plywood."
+  ],
+  "seconds": 20.5,
+  "note": "recipe: AI clips then real clips. items: AI/Flow: worried worker in vest at ply site (ply problem); AI (Flow, long-1111 shots 1-5): slab construction site with labour and props; REAL: PP beam-box mould, close; REAL: cutting PP sheet to size, cutter",
+  "who": "library",
+  "files": [
+    "assets/clips/ai-worker-worried.mp4",
+    "assets/clips/tg-1111-0037-1.mp4",
+    "assets/clips/beambox-pp-ground-3.mp4",
+    "assets/clips/pp-cutting-2.mp4"
+  ]
+}

@@ -884,6 +884,14 @@
       "evening": true,
       "cover": "https://vajraformwork.vercel.app/social/reel-real-1224-0705-cover.jpg",
       "yt": "3wDB_KKD9NM"
+    },
+    {
+      "id": "reel-real-1226-0704",
+      "caption": "captions/reel-real-1226-0704.txt",
+      "posted": "",
+      "video": "https://vajraformwork.vercel.app/social/reel-real-1226-0704.mp4",
+      "ai": true,
+      "evening": true
     }
   ],
   "hold": [

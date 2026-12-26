@@ -1202,6 +1202,17 @@
       "status": "approved",
       "by": "auto",
       "publish": "done"
+    },
+    {
+      "id": "reel-real-1226-0704",
+      "title": "AI + real reel from library: Ply cost pain to VAJRA lift (20s)\n⚠️ Reviewer: script se alag hai, dhyan se dekho.\nScene 1: Scene cuts to an unpromised real plywood clip instead of showing the full AI clip ai-worker-worried.mp4 (0.0-4.0s).\nScene 1 does not play the promised AI clip ai-worker-worried.mp4 for the full duration, cutting midway to unapproved b-roll footage of plywood.",
+      "file": "social/media/reel-real-1226-0704.mp4",
+      "caption": "captions/reel-real-1226-0704.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }
