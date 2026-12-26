@@ -492,3 +492,9 @@
 2026-12-25 04:48  QUEUE EMPTY (reel) - nothing to post. Add more items to queue.json.
 2026-12-25 14:02  QUEUE EMPTY (image) - nothing to post. Add more items to queue.json.
 2026-12-25 14:48  QUEUE EMPTY (reel) - nothing to post. Add more items to queue.json.
+2026-12-26 04:04  POSTING reel-real-1226-0704
+2026-12-26 04:04    TRIAL reel (non-followers first, auto-share if it performs)
+2026-12-26 04:05    IG OK https://www.instagram.com/reel/DhZdCH8BT7y/
+2026-12-26 04:06    FB OK video 2091943504797653
+2026-12-26 04:06    DONE. 0 posts left in queue.
+2026-12-26 04:06    LOW QUEUE WARNING: add more posts soon.
