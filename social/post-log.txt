@@ -507,3 +507,9 @@
 2026-12-27 04:12    IG ERR Reel processing failed
 2026-12-27 04:12    FB ERR Exception calling "UploadData" with "3" argument(s): "The remote server returned an error: (400) Bad Request."
 2026-12-27 04:12    NOT marked posted (IG failed). Will retry next run.
+2026-12-27 04:48  POSTING reel-real-1227-0704
+2026-12-27 04:48    TRIAL reel (non-followers first, auto-share if it performs)
+2026-12-27 04:48    IG OK https://www.instagram.com/reel/DhcGtYqhDEf/
+2026-12-27 04:48    FB OK video 1697703558486610
+2026-12-27 04:48    DONE. 0 posts left in queue.
+2026-12-27 04:48    LOW QUEUE WARNING: add more posts soon.
