@@ -1,0 +1,111 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "One-man lift cost cut reel",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 2.3,
+      "vo": "Ek haath se cut, ply ka kharcha band karo!",
+      "text1": "Ek haath se cut",
+      "text2": "Ply ka kharcha?",
+      "_len": 3.48,
+      "_promised": "real site clip pp-cutting-1.mp4 0.0-2.3s: Ek haath se cut, ply ka kharcha band karo!"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Sheet hatao, concrete smooth milta hai.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "real site clip slab-deshutter.mp4 0.0-4.0s: Sheet hatao, concrete smooth milta hai."
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 3.0,
+      "vo": "Site pe aaram, sheet ka kaam asaan.",
+      "text1": "",
+      "text2": "",
+      "_len": 3.0,
+      "_promised": "AI clip tg-1115-0911-3.mp4 0.0-3.0s: Site pe aaram, sheet ka kaam asaan."
+    },
+    {
+      "clip": 3,
+      "start": 0.0,
+      "end": 5.0,
+      "vo": "PP sheet lagao, ply ki tension se bacho.",
+      "text1": "",
+      "text2": "",
+      "_len": 5.0,
+      "_promised": "AI clip tg-1115-0911-4.mp4 0.0-5.0s: PP sheet lagao, ply ki tension se bacho."
+    },
+    {
+      "clip": 3,
+      "start": 5.0,
+      "end": 7.0,
+      "vo": "Ek haath se kaam, aasan!",
+      "text1": "",
+      "text2": "",
+      "_len": 2.05,
+      "_promised": "AI clip tg-1115-0911-4.mp4 5.0-7.0s: Ek haath se kaam, aasan!"
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Ply ka kharcha band karo, ek haath se VAJRA PP shuttering sheet lagao!\nSmooth finish, reusable aur lift ek aadmi se.\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork | 83050 70160\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": true,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "Circular saw cutting a grey PP board on site with approved hook text.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Worker stripping slab formwork overhead on an active construction site.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "Construction workers relaxing and drinking tea at the job site.",
+        "problem": ""
+      },
+      {
+        "n": 4,
+        "match": true,
+        "seen": "3D animated construction characters depicting nervous timber and confident PP sheet.",
+        "problem": ""
+      },
+      {
+        "n": 5,
+        "match": true,
+        "seen": "Continuation of 3D animated character scene with rebar figure talking.",
+        "problem": ""
+      }
+    ],
+    "issues": []
+  },
+  "review_line": "✅ Reviewer: script aur video match karte hain.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ✅ Reviewer: script aur video match karte hain."
+  ],
+  "seconds": 21.4,
+  "note": "recipe: real clips then AI clips. items: REAL: worker cutting grey PP sheet with circular cutter; REAL: de-shuttering formwork from below a slab; AI: contractor and labour resting on site; AI: animated cartoon characters depicting grey VAJRA sheets and bamboo props on a construction site",
+  "who": "library",
+  "files": [
+    "assets/clips/pp-cutting-1.mp4",
+    "assets/clips/slab-deshutter.mp4",
+    "assets/clips/tg-1115-0911-3.mp4",
+    "assets/clips/tg-1115-0911-4.mp4"
+  ]
+}

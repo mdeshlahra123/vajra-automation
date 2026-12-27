@@ -1213,6 +1213,17 @@
       "status": "approved",
       "by": "auto",
       "publish": "done"
+    },
+    {
+      "id": "reel-real-1227-0704",
+      "title": "AI + real reel from library: One-man lift cost cut reel (21s)\n✅ Reviewer: script aur video match karte hain.",
+      "file": "social/media/reel-real-1227-0704.mp4",
+      "caption": "captions/reel-real-1227-0704.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }
