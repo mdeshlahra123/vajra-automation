@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Beam & Column Shuttering Cost Savings",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Beam casting mein shuttering ka kharcha baar baar kyu badhana?",
+      "text1": "Shuttering kharcha",
+      "text2": "Kam kijiye",
+      "_len": 3.5,
+      "_promised": "real site clip beambox-pp-ground-2.mp4 0.0-3.5s: Beam casting mein shuttering ka kharcha baar baar kyu badhana?"
+    },
+    {
+      "clip": 1,
+      "start": 0.5,
+      "end": 4.5,
+      "vo": "VAJRA PP sheet columns mein fit baithti hai bina kisi jhanjhat.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.390000000000001,
+      "_promised": "real site clip tg-1107-0838-1.mp4 0.5-4.5s: VAJRA PP sheet columns mein fit baithti hai bina kisi jhanjhat."
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Sahi handling ke saath ye sheet ply se do-teen guna chalti hai.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.62,
+      "_promised": "REAL VAJRA photo: workers holding a finished VAJRA column shuttering"
+    },
+    {
+      "clip": 3,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Cutting aasan hai, har dhalai ka kharcha bachao aur thekedar ko bhejo.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.66,
+      "_promised": "REAL VAJRA photo: REAL hand cutting a VAJRA sheet with a normal circular cutter (cuts easily, like wood)"
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Beam aur column casting mein shuttering ka kharcha ab control mein laayein.\n\nVAJRA PP shuttering sheet aasan cutting aur fast fitting ke saath har dhalai ka kharcha kam karti hai. Sahi handling ke saath ply se do se teen guna lambi chalti hai.\n\nApne thekedar aur mistri bhai ke saath share kijiye.\n\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork\nCall / WhatsApp: 83050 70160\n\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": true,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "Real site video clip showing a beam box shuttering panel assembled with grey PP sheet and wood battens lying on the ground, matching beambox-pp-ground-2.mp4 with the specified on-screen text.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": true,
+        "seen": "Two construction workers in safety helmets and vests assembling column formwork, matching the promised real site clip tg-1107-0838-1.mp4.",
+        "problem": ""
+      },
+      {
+        "n": 3,
+        "match": true,
+        "seen": "Photo of workers holding and positioning a finished column box shuttering fabricated with grey VAJRA PP sheet and timber battens, matching the promise.",
+        "problem": ""
+      },
+      {
+        "n": 4,
+        "match": true,
+        "seen": "Photo showing a person's hand cutting a grey VAJRA sheet using a red circular cutter, cleanly matching the promised real demonstration photo.",
+        "problem": ""
+      }
+    ],
+    "issues": []
+  },
+  "review_line": "✅ Reviewer: script aur video match karte hain.",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"t",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ✅ Reviewer: script aur video match karte hain."
+  ],
+  "seconds": 21.6,
+  "note": "recipe: real clips + real photos. items: REAL: PP beam-box moulds ready for casting; REAL: labour installing grey VAJRA shuttering sheets on a concrete column at a construction site; v6-done.jpg; sheet-cut.jpg",
+  "who": "library",
+  "files": [
+    "assets/clips/beambox-pp-ground-2.mp4",
+    "assets/clips/tg-1107-0838-1.mp4",
+    "assets/photos/v6-done.jpg",
+    "assets/photos/sheet-cut.jpg"
+  ]
+}
