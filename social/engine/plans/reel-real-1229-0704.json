@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "Ply kharcha band, VAJRA proof reel",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Har slab pe naya ply ka kharcha band karo!",
+      "text1": "Ply ka kharcha?",
+      "text2": "Band karo",
+      "_len": 4.0,
+      "_promised": "real site clip tg-1108-0837-2.mp4 0.0-4.0s: Har slab pe naya ply ka kharcha band karo!"
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "VAJRA sheet se smooth finish, baar baar ply ki zaroorat nahi.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.8,
+      "_promised": "real site clip tg-1108-0837-3.mp4 0.0-4.0s: VAJRA sheet se smooth finish, baar baar ply ki zaroorat nahi."
+    },
+    {
+      "clip": 2,
+      "start": 0.0,
+      "end": 4.0,
+      "vo": "Ek haath se uthao, site ka paisa bachaao.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.0,
+      "_promised": "real site clip tg-1109-1109-2.mp4 0.0-4.0s: Ek haath se uthao, site ka paisa bachaao."
+    }
+  ],
+  "end_vo": "Kharcha kam karo, VAJRA se. Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "VAJRA PP shuttering sheet se plywood ka kharcha band karo.\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\nFollow kijiye @vajraformwork | 83050 70160\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review": {
+    "ok": false,
+    "scenes": [
+      {
+        "n": 1,
+        "match": true,
+        "seen": "Close-up of wet, damaged, decaying brown plywood shuttering sheets on a construction site with on-screen text 'Ply ka kharcha? / Band karo'.",
+        "problem": ""
+      },
+      {
+        "n": 2,
+        "match": false,
+        "seen": "A smiling couple standing inside a finished room looking up at the ceiling; no VAJRA sheet or site formwork finish is shown.",
+        "problem": "Does not match promised real site clip tg-1108-0837-3.mp4; shows a couple indoors instead of the VAJRA sheet site footage."
+      },
+      {
+        "n": 3,
+        "match": false,
+        "seen": "A construction worker in a yellow hardhat shouting into a phone on site; no sheet is being lifted with one hand.",
+        "problem": "Does not match promised real site clip tg-1109-1109-2.mp4 ('Ek haath se uthao'); shows a man talking on a phone rather than lifting the sheet with one hand."
+      }
+    ],
+    "issues": [
+      "Scene 2 used unrelated footage of a couple instead of the promised real site clip tg-1108-0837-3.mp4 showing the VAJRA sheet smooth finish.",
+      "Scene 3 used footage of an angry supervisor on a phone instead of the promised real site clip tg-1109-1109-2.mp4 demonstrating lifting the sheet with one hand."
+    ]
+  },
+  "review_line": "⚠️ Reviewer: script se alag hai, dhyan se dekho.\nScene 2: Does not match promised real site clip tg-1108-0837-3.mp4; shows a couple indoors instead of the VAJRA sheet site footage.\nScene 3: Does not match promised real site clip tg-1109-1109-2.mp4 ('Ek haath se uthao'); shows a man talking on a phone rather than lifting the sheet with one hand.\nScene 2 used unrelated footage of a couple instead of the promised real site clip tg-1108-0837-3.mp4 sh",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"t",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ⚠️ Reviewer: script se alag hai, dhyan se dekho. | Scene 2: Does not match promised real site clip tg-1108-0837-3.mp4; shows a couple indoors instead of the VAJRA sheet site footage. | Scene 3: Does not match promised real site clip tg-1109-1109-2.mp4 ('Ek haath se uthao'); shows a man talking on a phone rather than lifting the sheet with one hand. | Scene 2 used unrelated footage of a couple instead of the promised real site clip tg-1108-0837-3.mp4 sh"
+  ],
+  "seconds": 18.8,
+  "note": "recipe: full real clips. items: REAL: damaged wet brown plywood sheets showing internal rotting and splintering; REAL: contractor couple inspecting a smooth exposed concrete ceiling cast using grey VAJRA shuttering sheets; REAL: contractor in hard hat talking on phone at a construction site",
+  "who": "library",
+  "files": [
+    "assets/clips/tg-1108-0837-2.mp4",
+    "assets/clips/tg-1108-0837-3.mp4",
+    "assets/clips/tg-1109-1109-2.mp4"
+  ]
+}

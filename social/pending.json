@@ -1235,6 +1235,17 @@
       "status": "approved",
       "by": "auto",
       "publish": "done"
+    },
+    {
+      "id": "reel-real-1229-0704",
+      "title": "Real reel from library: Ply kharcha band, VAJRA proof reel (19s)\n⚠️ Reviewer: script se alag hai, dhyan se dekho.\nScene 2: Does not match promised real site clip tg-1108-0837-3.mp4; shows a couple indoors instead of the VAJRA sheet site footage.\nScene 3: Does not match promised real site clip tg-1109-1109-2.mp4 ('Ek haath se uthao'); shows a man talking on a phone rather than lifting the sheet with one hand.\nScene 2 used unrelated footage of a couple instead of the promised real site clip tg-1108-0837-3.mp4 sh",
+      "file": "social/media/reel-real-1229-0704.mp4",
+      "caption": "captions/reel-real-1229-0704.txt",
+      "position": "alternate",
+      "real": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }
