@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "issues": [],
+  "title": "VAJRA sheet repeat use and smooth finish",
+  "segments": [
+    {
+      "clip": 0,
+      "start": 1.0,
+      "end": 5.0,
+      "vo": "Har dhalai par ply badalna band kijiye, VAJRA sheet lagaiye.",
+      "text1": "Ply badalna",
+      "text2": "Band kijiye",
+      "_len": 4.51,
+      "_promised": "AI clip tg-1111-0037-2.mp4 1.0-5.0s: Har dhalai par ply badalna band kijiye, VAJRA sheet lagaiye."
+    },
+    {
+      "clip": 1,
+      "start": 0.0,
+      "end": 3.5,
+      "vo": "Ply se do teen guna zyada chalti hai, sahi handling ke saath.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.140000000000001,
+      "_promised": "AI clip tg-1106-1853-2.mp4 0.0-3.5s: Ply se do teen guna zyada chalti hai, sahi handling ke saath."
+    },
+    {
+      "clip": 3,
+      "start": 2.5,
+      "end": 6.5,
+      "vo": "Apne thekedar ko bhejo, har dhalai par aisi smooth finish paao.",
+      "text1": "",
+      "text2": "",
+      "_len": 4.48,
+      "_promised": "real site clip tg-1105-0922-3.mp4 2.5-6.5s: Apne thekedar ko bhejo, har dhalai par aisi smooth finish paao."
+    }
+  ],
+  "end_vo": "Comment mein PP likhiye, follow kijiye, rate aapke DM mein.",
+  "caption": "Har project mein bar-bar ply khareedne ka jhanjhat khatam kijiye. VAJRA PP shuttering sheet se har dhalai ka kharcha kam aur concrete finish ekdum smooth.\n\nComment mein PP likhiye, follow kijiye, rate aapke DM mein.\n\nFollow kijiye @vajraformwork\n83050 70160 (Call / WhatsApp)\n\n#PPFormwork #PlasticShuttering #Shuttering #Formwork #Construction #Contractors #Builders #Chhattisgarh #Raipur #Durg #Bhilai",
+  "review_line": "⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 503: {\"error\":{\"message\":\"gemini-3.8-flash is currently experiencing high",
+  "build_log": [
+    "plan ok=True issues=[]",
+    "music failed: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model lyria-3-pro (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"t",
+    "polish: fx ok: comment-box, captions ok",
+    "review: ⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 503: {\"error\":{\"message\":\"gemini-3.8-flash is currently experiencing high"
+  ],
+  "seconds": 16.8,
+  "note": "recipe: AI clips then real clips. items: AI (Flow, long-1111 shots 1-5): labour installing grey VAJRA sheet on site; REAL: workers unloading grey VAJRA sheets from a truck at a construction site; REAL: grey VAJRA sheet with water drops on a construction site; REAL: smooth concrete column showcasing the neat finish achieved with grey VAJRA ",
+  "who": "library",
+  "files": [
+    "assets/clips/tg-1111-0037-2.mp4",
+    "assets/clips/tg-1106-1853-2.mp4",
+    "assets/clips/tg-1115-0911-1.mp4",
+    "assets/clips/tg-1105-0922-3.mp4"
+  ]
+}

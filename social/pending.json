@@ -1246,6 +1246,17 @@
       "status": "approved",
       "by": "auto",
       "publish": "done"
+    },
+    {
+      "id": "reel-real-0101-0704",
+      "title": "AI + real reel from library: VAJRA sheet repeat use and smooth finish (17s)\n⚠️ Reviewer nahi chala: all text/vision providers failed: gemini: HTTP 503: {\"error\":{\"message\":\"gemini-3.8-flash is currently experiencing high",
+      "file": "social/media/reel-real-0101-0704.mp4",
+      "caption": "captions/reel-real-0101-0704.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "sent",
+      "msg_id": 1419,
+      "sent_at": "2027-01-01 07:19"
     }
   ]
 }
