@@ -927,10 +927,12 @@
     {
       "id": "reel-real-0102-0704",
       "caption": "captions/reel-real-0102-0704.txt",
-      "posted": "",
+      "posted": "2027-01-02",
       "video": "https://vajraformwork.vercel.app/social/reel-real-0102-0704.mp4",
       "ai": true,
-      "evening": true
+      "evening": true,
+      "cover": "https://vajraformwork.vercel.app/social/reel-real-0102-0704-cover.jpg",
+      "yt": "BtYYnHZsShQ"
     }
   ],
   "hold": [
