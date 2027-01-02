@@ -1257,6 +1257,17 @@
       "status": "sent",
       "msg_id": 1419,
       "sent_at": "2027-01-01 07:19"
+    },
+    {
+      "id": "reel-real-0102-0704",
+      "title": "AI + real reel from library: VAJRA sheet ply expense savings (19s)\n✅ Reviewer: script aur video match karte hain.",
+      "file": "social/media/reel-real-0102-0704.mp4",
+      "caption": "captions/reel-real-0102-0704.txt",
+      "position": "alternate",
+      "ai": true,
+      "status": "approved",
+      "by": "auto",
+      "publish": "todo"
     }
   ]
 }
